@@ -588,7 +588,7 @@ Relics generate +33% food in addition to gold.
 - Town Centers provide +150 gold when built, starting in the Feudal Age; Houses/Mills provide +10/+40 food when built.
 - Blacksmiths, Markets, Monasteries, Universities, and Caravanserais are built 80% faster.
 - Foot archers and infantry attack 11% faster starting in the Castle Age.
-- Castle Age technologies at the University, Market, Blacksmith and Stable cost -30%.
+- Castle Age technologies at the University, Market, Blacksmith, Mining Camp and Stable cost -30%.
 
 **Unique Units**
 
