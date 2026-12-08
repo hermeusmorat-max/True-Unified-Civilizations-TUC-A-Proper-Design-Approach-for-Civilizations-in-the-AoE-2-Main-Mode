@@ -4,12 +4,12 @@ If so many people — and the developers themselves — love the fragmentation o
 
 ---
 
-### TUC: Roster & Naming Principles
+**TUC: Roster & Naming Principles**
 
 **This is a new naming style and game civilization design approach in general that I developed for the AoE 2 main mode:**
 
 <details>
-<summary><strong>Naming Principles</strong></summary>
+<summary><strong>Naming Principles</strong></summary><br>
 
 1. **Rural Peasantry & Toiling Populace:** Names are drawn from historical words for tillers, herders, rural householders, and the toiling populace in general — excluding words that define people solely through legal servitude, serfdom, or tax-paying subjection.
 2. **Historical Continuity:** Each word or its etymological root is anchored in the formative or classical era of its civilization, while allowing established modern forms that preserve clear semantic continuity.
@@ -20,12 +20,12 @@ If so many people — and the developers themselves — love the fragmentation o
 
 </details>
 
-#### Civilization Roster
+**Civilization Roster**
 
 <details>
-<summary><code>Ratai          </code> | <code>East-Slavic-core civilization</code></summary>
+<summary><code>Ratai          </code> | <code>East-Slavic-core civilization</code></summary><br>
 
-## Civilization Bonuses
+**Civilization Bonuses**
 
 * Palisade Walls cost -67% and are built 100% faster.
 * Lumber Camp technologies are 40% more effective.
@@ -33,19 +33,21 @@ If so many people — and the developers themselves — love the fragmentation o
 * When advancing to the Feudal Age, a Trade Cart spawns at the Town Center; it refunds 100% of its cost when killed.
 * Lumberjacks regenerate 10 hit points per minute.
 
-## Unique Units
+**Unique Units**
 
-### Gorodnik
+**Gorodnik**
 
 *Castle Age unique infantry unit. Can construct and repair the Krepost, and adds extra arrows when garrisoned.*
 
-#### Training
+*Training*
+
 * **Trained at:** Castle
 * **Food:** 55
 * **Gold:** 30
 * **Training time:** 42 seconds
 
-#### Statistics
+*Statistics*
+
 * **Hit points:** 75, 95 (Elite)
 * **Melee attack:** 6, 7 (Elite)
 * **Attack bonuses:** +6 vs Siege weapons
@@ -56,22 +58,25 @@ If so many people — and the developers themselves — love the fragmentation o
 * **Movement speed:** 0.9
 * **Line of Sight:** 6
 
-#### Upgrades
+*Upgrades*
+
 * **Upgrades to:** Elite Gorodnik
 * **Upgrade cost:** 400 food, 400 gold
 * **Upgrade time:** 45 seconds
 
-### Abatis Watchman
+**Abatis Watchman**
 
 *Castle Age unique upgrade of the Archer. Can construct and repair Palisade Walls.*
 
-#### Training
+*Training*
+
 * **Trained at:** Archery Range
 * **Wood:** 25
 * **Gold:** 45
 * **Training time:** 35 seconds
 
-#### Statistics
+*Statistics*
+
 * **Hit points:** 50
 * **Pierce attack:** 4
 * **Attack bonuses:** +3 vs Spearman
@@ -85,27 +90,30 @@ If so many people — and the developers themselves — love the fragmentation o
 * **Movement speed:** 0.96
 * **Line of Sight:** 6
 
-#### Upgrades
+*Upgrades*
+
 * **Upgrades from:** Archer
 * **Upgrade cost:** 275 food, 125 gold
 * **Upgrade time:** 35 seconds
 * **Upgrades to:** None
 
-## Regional Units
+**Regional Units**
 
-### Steppe Lancer
+**Steppe Lancer**
 
-### Baghatur
+**Baghatur**
 
 *Castle Age regional heavy cavalry unit.*
 
-#### Training
+*Training*
+
 * **Trained at:** Stable
 * **Food:** 120
 * **Gold:** 80
 * **Training time:** 60 seconds
 
-#### Statistics
+*Statistics*
+
 * **Hit points:** 155, 205 (Elite)
 * **Melee attack:** 8, 9 (Elite)
 * **Attack bonuses:** +20, +30 (Elite) vs Cavalry
@@ -117,32 +125,33 @@ If so many people — and the developers themselves — love the fragmentation o
 * **Movement speed:** 1.45
 * **Line of Sight:** 5
 
-#### Upgrades
+*Upgrades*
+
 * **Upgrades to:** Elite Baghatur
 * **Upgrade cost:** 1,100 food, 550 gold
 * **Upgrade time:** 240 seconds
 
-### Krepost
+**Krepost**
 
-## Unique Technologies
+**Unique Technologies**
 
-### Detinets
+**Detinets**
 
 *Castle Age, cost 400 wood, 400 gold. Research time: 40s*
 
 **Effect:** Castles, Towers, Walls, Town Centers and Kreposts have 40% of their stone cost paid in wood instead.
 
-### Prikazy
+**Prikazy**
 
 *Imperial Age, cost 700 food, 700 gold. Research time: 50s*
 
 **Effects:** Gorodnik, Baghatur, Steppe Lancer, Cavalry Archer and Abatis Watchman gold cost reduced by 50%; Bombard Cannon/Hand Cannoneer +3/+5 pierce armor.
 
-## Team Bonus
+**Team Bonus**
 
 Wood sources last 15% longer.
 
-## Missing Technologies
+**Missing Technologies**
 
 | **Building** | **Missing** |
 |----|----|
@@ -157,7 +166,7 @@ Wood sources last 15% longer.
 | Mining Camp | Stone Shaft Mining, Gold Shaft Mining |
 | Castle | Hoardings |
 
-## History
+**History**
 
 Around the 6th century, Slavic tribes spread across the vast forests and river basins of the East European Plain. Contemporary Byzantine and Latin chroniclers—such as Procopius and Jordanes—describe the Sklaveni and the Antes, communities of farmers and river-farers who colonized harsh, densely wooded lands where survival depended on sustained collective labor. In the Old East Slavic tongue, agrarian tillers were known as *ratai* (from *orati*, "to plough")—a word attested in the *Primary Chronicle* and *The Tale of Igor's Campaign* for the primary producers who formed the economic backbone of the land.
 
@@ -172,29 +181,29 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 </details>
 
 <details>
- <summary><code>Tezaci         </code> | <code>South-Slavic-core civilization</code></summary>
-      
+<summary><code>Tezaci         </code> | <code>South-Slavic-core civilization</code></summary><br>
 
-## Civilization Bonuses
+**Civilization Bonuses**
 
 - Hulk-line units train +54% faster.
 - Markets spawn a Scout Cavalry when built.
 - Researching Coinage and Caravan upgrades Knight to Cavalier; researching Banking upgrades Cavalry Archer/Light Cavalry to Heavy Mounted Crossbowman/Hussar.
 - Sanctity is free.
-## Unique Units
 
-### Konnik
+**Unique Units**
+
+**Konnik**
 
 *Castle Age unique heavy cavalry unit with resistance to anti-cavalry bonus damage.*
 
-#### Training
+*Training*
 
 - **Trained at:** Castle, Krepost
 - **Food:** 55
 - **Gold:** 80
 - **Training time:** 19 seconds
 
-#### Statistics
+*Statistics*
 
 - **Hit points:** 100, 120 (Elite)
 - **Melee attack:** 11, 14 (Elite)
@@ -205,38 +214,39 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 - **Movement speed:** 1.35
 - **Line of Sight:** 5
 
-#### Upgrades
+*Upgrades*
 
 - **Upgrades to:** Elite Konnik
 - **Upgrade cost:** 1,200 food, 700 gold
 - **Upgrade time:** 70 seconds
 
-## Regional Units
+**Regional Units**
 
-### Krepost
+**Krepost**
 
-### Mounted Crossbowman 
+**Mounted Crossbowman**
+
 *(Only after researching Banking. Cranequins available.)*
 
-## Unique Technologies
+**Unique Technologies**
 
-### Zakon o Rudnicima
+**Zakon o Rudnicima**
 
 *Castle Age, cost 225 food, 225 wood. Research time: 50s*
 
 **Effect:** Miners work +25% faster.
 
-### Slovenski Mac
+**Slovenski Mac**
 
 *Imperial Age, cost 575 food, 500 gold. Research time: 65s*
 
 **Effect:** Melee units (except Spearman-line) +1 melee armor and attack +25% faster.
 
-## Team Bonus
+**Team Bonus**
 
 Markets and Mining Camps provide +5 population.
 
-## Missing Technologies
+**Missing Technologies**
 
 | Building | Missing |
 | :--- | :--- |
@@ -247,9 +257,7 @@ Markets and Mining Camps provide +5 population.
 | Archery Range | Heavy Cavalry Archer, Parthian Tactics |
 | Siege Workshop | Heavy Scorpion, Siege Onager |
 
-
-
-## History
+**History**
 
 From the 6th and 7th centuries onward, South Slavic communities settling across the river basins and mountain valleys of the Balkans forged a resilient agrarian-pastoral society. In the fertile river valleys (*župe*), rural households organized into extended family cooperatives (*zadruge*) and communities of tillers and vineyard-keepers attested in medieval Balkan statutes and charters as *težaci*. Alongside highland herders and pack-caravan drivers (*vlasi*), these rural communities sustained both lowland grain and wine production and the overland transport arteries linking the Balkan interior to the Adriatic coast.
 
@@ -264,50 +272,52 @@ In the 16th century, even under shifting imperial borders, the communities of th
 </details>
 
 <details>
-<summary><code>Rolnicy        </code> | <code>West-Slavic-core civilization</code></summary>
+<summary><code>Rolnicy        </code> | <code>West-Slavic-core civilization</code></summary><br>
 
-## Civilization Bonuses
+**Civilization Bonuses**
 
 - Folwark replaces Mill.
 - Stone Miners generate gold in addition to stone.
 - Mining Camp upgrades are free.
 - Gunpowder units move +10% faster.
 
-## Unique Units
+**Unique Units**
 
-### Leitis
+**Leitis**
+
 *(Base melee/pierce armor +1/+1, but costs +25 gold)*
 
-### Hussite Wagon
+**Hussite Wagon**
+
 *(Available immediately with elite stats in the Siege Workshop when advancing to the Imperial Age and researching Chemistry, but costs +30 gold)*
 
-### Houfnice
+**Houfnice**
 
-### Winged Hussar
+**Winged Hussar**
 
-## Regional Units
+**Regional Units**
 
-### Mounted Crossbowman
+**Mounted Crossbowman**
 
-## Unique Technologies
+**Unique Technologies**
 
-### Sluzba Ziemska
+**Sluzba Ziemska**
 
 *Castle Age, cost 450 food, 400 gold. Research time: 40s*
 
 **Effect:** Knight-line costs -60% gold; Mounted Crossbowmen cost -60% wood.
 
-### Choragwie
+**Choragwie**
 
 *Imperial Age, cost 400 food, 400 gold. Research time: 45s*
 
 **Effect:** Knight-line/Mounted Crossbowmen-line/Leitis base movement speed +0.15/+0.1/+0.1
 
-## Team Bonus
+**Team Bonus**
 
 Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chemistry).
 
-## Missing Technologies
+**Missing Technologies**
 
 | Building | Missing |
 | :--- | :--- |
@@ -322,30 +332,30 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 </details>
 
 <details>
-<summary><code>Husbandmen     </code> | Anglo-Frisian-core civilization</summary>
+<summary><code>Husbandmen     </code> | Anglo-Frisian-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Bauern         </code> | Continental-West-Germanic-core civilization</summary>
+<summary><code>Bauern         </code> | Continental-West-Germanic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Bonder         </code> | North-Germanic-core civilization</summary>
+<summary><code>Bonder         </code> | North-Germanic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Laboureurs     </code> | <code>Gallo-Romance-core civilization</code></summary>
+<summary><code>Laboureurs     </code> | <code>Gallo-Romance-core civilization</code></summary><br>
 
-## Civilization Bonuses
+**Civilization Bonuses**
 
 - Squires, Arbalester, Cranequins, Masonry, and Mill upgrades -50% cost and research +100% faster.
 - Cavalier upgrade is available in the Castle Age and costs -50%.
@@ -353,34 +363,35 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 - Castles have 25% of their stone cost paid in half that amount of gold instead.
 - Gunpowder units +25% attack.
 
-## Unique Units
+**Unique Units**
 
-### Coustillier
+**Coustillier**
+
 *(-20 hit points)*
 
-## Regional Units
+**Regional Units**
 
-### Mounted Crossbowman
+**Mounted Crossbowman**
 
-## Unique Technologies
+**Unique Technologies**
 
-### Chivalry
+**Chivalry**
 
 *Castle Age, cost 600 wood, 700 gold. Research time: 55s*
 
 **Effect:** Stables work +40% faster; Knight-line regenerates +10 hit points per minute.
 
-### Ordonnance Companies
+**Ordonnance Companies**
 
 *Imperial Age, cost 200 food, 1000 gold. Research time: 60s*
 
 **Effect:** Mounted units regenerate +15 hit points per minute.
 
-## Team Bonus
+**Team Bonus**
 
 Relics generate +33% food in addition to gold.
 
-## Missing Technologies
+**Missing Technologies**
 
 | Building | Missing |
 | :--- | :--- |
@@ -391,207 +402,205 @@ Relics generate +33% food in addition to gold.
 | Monastery | Theocracy |
 </details>
 
-
 <details>
-<summary><code>Campesinos     </code> | Ibero-Romance-core civilization</summary>
+<summary><code>Campesinos     </code> | Ibero-Romance-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Contadini      </code> | Italo-Romance-core civilization</summary>
+<summary><code>Contadini      </code> | Italo-Romance-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Tarani         </code> | East-Romance-core civilization</summary>
+<summary><code>Tarani         </code> | East-Romance-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Ergates        </code> | Romaic-core civilization</summary>
+<summary><code>Ergates        </code> | Romaic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Falusiak       </code> | Hungarian-core civilization</summary>
+<summary><code>Falusiak       </code> | Hungarian-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Barzigaran     </code> | Iranic-core civilization</summary>
+<summary><code>Barzigaran     </code> | Iranic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Kisan          </code> | Indic-core civilization</summary>
+<summary><code>Kisan          </code> | Indic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Uzhavar        </code> | Dravidian-core civilization</summary>
+<summary><code>Uzhavar        </code> | Dravidian-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Nongren        </code> | Sinitic-core civilization</summary>
+<summary><code>Nongren        </code> | Sinitic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Zhingpa        </code> | Tibeto-Burman-core civilization</summary>
+<summary><code>Zhingpa        </code> | Tibeto-Burman-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Nomin          </code> | Japonic-core civilization</summary>
+<summary><code>Nomin          </code> | Japonic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Nongbu         </code> | Koreanic-core civilization</summary>
+<summary><code>Nongbu         </code> | Koreanic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Nhanong        </code> | Vietic-core civilization</summary>
+<summary><code>Nhanong        </code> | Vietic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Neaksre        </code> | Khmer-core civilization</summary>
+<summary><code>Neaksre        </code> | Khmer-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Petani         </code> | Austronesian-core civilization</summary>
+<summary><code>Petani         </code> | Austronesian-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Awamm          </code> | Semitic-core civilization</summary>
+<summary><code>Awamm          </code> | Semitic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Manoma         </code> | Chadic-core civilization</summary>
+<summary><code>Manoma         </code> | Chadic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Imksawen       </code> | Amazigh-core civilization</summary>
+<summary><code>Imksawen       </code> | Amazigh-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Reermiyi       </code> | Cushitic-core civilization</summary>
+<summary><code>Reermiyi       </code> | Cushitic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Balimi         </code> | Atlantic-Congo-core civilization</summary>
+<summary><code>Balimi         </code> | Atlantic-Congo-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Senekelaw      </code> | Mande-core civilization</summary>
+<summary><code>Senekelaw      </code> | Mande-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Barewu         </code> | Nilo-Saharan-core civilization</summary>
+<summary><code>Barewu         </code> | Nilo-Saharan-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Malchid        </code> | Mongolic-core civilization</summary>
+<summary><code>Malchid        </code> | Mongolic-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Malshylar      </code> | Kipchak-core civilization</summary>
+<summary><code>Malshylar      </code> | Kipchak-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Koyluler       </code> | Oghuz-core civilization</summary>
+<summary><code>Koyluler       </code> | Oghuz-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Qishlaqliklar  </code> | <code>Karluk-core civilization</code></summary>
+<summary><code>Qishlaqliklar  </code> | <code>Karluk-core civilization</code></summary><br>
 
-
-## Civilization Bonuses
+**Civilization Bonuses**
 
 - Town Centers provide +150 gold when built, starting in the Feudal Age; Houses/Mills provide +10/+40 food when built.
 - Blacksmiths, Markets, Monasteries, Universities, and Caravanserais are built 80% faster.
 - Foot archers and infantry attack 11% faster starting in the Castle Age.
 - Castle Age technologies at the University, Market, Blacksmith and Stable cost -30%.
 
-## Unique Units
+**Unique Units**
 
-### Yariqli
+**Yariqli**
 
 *Castle Age unique armored cavalry archer.*
 
-#### Training
+*Training*
 
 - **Trained at:** Castle
 - **Wood:** 60
 - **Gold:** 80
 - **Training time:** 30 seconds
 
-#### Statistics
+*Statistics*
 
 - **Hit points:** 85, 105 (Elite)
 - **Pierce attack:** 7, 8 (Elite)
@@ -605,39 +614,39 @@ Relics generate +33% food in addition to gold.
 - **Movement speed:** 1.4
 - **Line of Sight:** 5, 6 (Elite)
 
-#### Upgrades
+*Upgrades*
 
 - **Upgrades to:** Elite Yariqli
 - **Upgrade cost:** 800 food, 550 gold
 - **Upgrade time:** 50 seconds
 
-## Regional Units
+**Regional Units**
 
-### Steppe Lancer
+**Steppe Lancer**
 
-### Baghatur
+**Baghatur**
 
-### Caravanserai
+**Caravanserai**
 
-## Unique Technologies
+**Unique Technologies**
 
-### Temirchi
+**Temirchi**
 
 *Castle Age, cost 250 food, 200 gold. Research time: 45s*
 
 **Effect:** Yariqli +4 melee armor.
 
-### Ariq
+**Ariq**
 
 *Imperial Age, cost 400 wood, 400 food. Research time: 45s*
 
 **Effect:** Farms contain +400 food and Farmers work +15% faster.
 
-## Team Bonus
+**Team Bonus**
 
 Stables work +20% faster.
 
-## Missing Technologies
+**Missing Technologies**
 
 | Building | Missing |
 | --- | --- |
@@ -648,7 +657,7 @@ Stables work +20% faster.
 | Mill | Crop Rotation |
 | Lumber Camp | Two-Man Saw |
 
-## History
+**History**
 
 From the 8th century onward, Turkic steppe communities settling across the river valleys and desert margins of Central Asia merged with ancient Sogdian and Tocharian oasis societies to forge a distinct agrarian-urban civilization. Seasonal winter encampments (*qishlaq*, literally "wintering place") gradually evolved into permanent, densely populated farming villages sustained by complex irrigation. Around walled *havli* homesteads, rural householders cultivated irrigated grain fields alongside orchards, vineyards, and melon gardens, harvesting multiple crops a year across the fertile valleys. As *qishlaq* came to signify a settled village, its tillers and rural householders became known in Chagatai and classical Turkic usage as *qishlaqliklar*—the productive agrarian backbone of the region.
 
@@ -660,25 +669,24 @@ During the 14th and 15th centuries, monumental state patronage elevated the regi
 
 By the 16th century, sophisticated hydraulic engineering—combining subterranean aqueducts, trunk irrigation canals (*ariq*), and open distribution channels and reservoirs—alongside practical farming and horticulture manuals such as *Irshad al-Zira'a* turned the oases into major exporters of cotton textiles, silk, and dried fruit. Defended by fortified cities, caravan strongholds, and mobile cavalry hosts, the *qishlaqliklar* communities preserved a cohesive, enduring oasis civilization at the heart of Asia.
 
-
 </details>
 
 <details>
-<summary><code>Macehualtin    </code> | Nahuan-core civilization</summary>
+<summary><code>Macehualtin    </code> | Nahuan-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Ahcolob        </code> | Mayan-core civilization</summary>
+<summary><code>Ahcolob        </code> | Mayan-core civilization</summary><br>
 
 —
 
 </details>
 
 <details>
-<summary><code>Llankaqkuna    </code> | Quechuan-core civilization</summary>
+<summary><code>Llankaqkuna    </code> | Quechuan-core civilization</summary><br>
 
 —
 
