@@ -279,7 +279,7 @@ In the 16th century, even under shifting imperial borders, the communities of th
 
 - Folwark replaces Mill.
 - Stone Miners generate gold in addition to stone.
-- Mining Camp upgrades are free.
+- Castle Age Mining Camp technologies are 100% more effective.
 - Gunpowder units move +10% faster.
 
 **Unique Units**
