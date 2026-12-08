@@ -25,8 +25,6 @@ If so many people — and the developers themselves — love the fragmentation o
 <details>
 <summary><code>Ratai          </code> | <code>East-Slavic-core civilization</code></summary>
 
-<img src="upload://iij8GmeRBb9QiMRoByHIUvor0Mu.jpeg" width="128" height="128">
-
 ## Civilization Bonuses
 
 * Palisade Walls cost -67% and are built 100% faster.
