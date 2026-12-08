@@ -325,6 +325,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 | Stable | Cavalier, Paladin, Hussar |
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
 | Monastery | Atonement, Heresy |
+| Market | Guilds |
 | Dock | Fast Fire Ship, Galleon, Carrack, Elite Cannon Galleon |
 | University | Dry Dock, Carvel Hull, Shipwright, Heated Shot |
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics, Thumb Ring |
@@ -397,6 +398,7 @@ Relics generate +33% food in addition to gold.
 | :--- | :--- |
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics, Thumb Ring |
 | Barracks | Champion |
+| Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
 | University | Incendiaries, Shipwright, Heated Shot |
 | Siege Workshop | Siege Ram, Siege Onager, Heavy Scorpion |
 | Monastery | Theocracy |
