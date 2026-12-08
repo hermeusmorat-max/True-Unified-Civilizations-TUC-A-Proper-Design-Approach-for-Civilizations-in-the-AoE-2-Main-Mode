@@ -250,6 +250,7 @@ Markets and Mining Camps provide +5 population.
 
 | Building | Missing |
 | :--- | :--- |
+| Barracks | Halberdier |
 | Monastery | Fervor, Redemption, Heresy |
 | University | Shipwright, Siege Engineers |
 | Castle | Hoardings |
@@ -652,6 +653,7 @@ Stables work +20% faster.
 
 | Building | Missing |
 | --- | --- |
+| Barracks | Squires |
 | Stable | Knight, Cavalier, Paladin |
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Cannon Galleon, Elite Cannon Galleon |
 | University | Careening, Dry Dock, Shipwright, Heated Shot |
