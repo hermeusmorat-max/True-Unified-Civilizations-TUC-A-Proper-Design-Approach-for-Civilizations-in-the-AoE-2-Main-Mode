@@ -401,6 +401,7 @@ Relics generate +33% food in addition to gold.
 | Barracks | Champion |
 | Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
 | University | Incendiaries, Shipwright, Heated Shot |
+| Mining Camp | Gold Shaft Mining |
 | Siege Workshop | Siege Ram, Siege Onager, Heavy Scorpion |
 | Monastery | Theocracy |
 </details>
