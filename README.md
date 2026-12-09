@@ -585,7 +585,7 @@ Relics generate +33% food in addition to gold.
 
 **Civilization Bonuses**
 
-- One additional Town Center can be built in Feudal Age.
+- A second Town Center can be built in the Feudal Age.
 - Houses/Mills provide +10/+40 food when built.
 - Blacksmiths, Markets, Monasteries, Universities, and Caravanserais are built 300% faster.
 - Foot archers and infantry attack 11% faster starting in the Castle Age.
