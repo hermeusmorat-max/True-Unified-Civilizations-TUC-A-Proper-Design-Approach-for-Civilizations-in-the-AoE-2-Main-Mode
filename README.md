@@ -328,7 +328,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 | Monastery | Atonement, Heresy |
 | Market | Guilds |
 | Dock | Fast Fire Ship, Galleon, Carrack, Elite Cannon Galleon |
-| University | Dry Dock, Carvel Hull, Shipwright, Heated Shot |
+| University | Dry Dock, Carvel Hull, Shipwright, Heated Shot, Keep |
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics, Thumb Ring |
 
 </details>
@@ -656,8 +656,9 @@ Stables work +20% faster.
 | --- | --- |
 | Barracks | Squires |
 | Stable | Knight, Cavalier, Paladin |
+| Siege Workshop | Heavy Scorpion, Siege Ram |
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Cannon Galleon, Elite Cannon Galleon |
-| University | Careening, Dry Dock, Shipwright, Heated Shot |
+| University | Careening, Dry Dock, Shipwright, Heated Shot, Keep, Architecture |
 | Monastery | Heresy |
 | Mill | Crop Rotation |
 | Lumber Camp | Two-Man Saw |
