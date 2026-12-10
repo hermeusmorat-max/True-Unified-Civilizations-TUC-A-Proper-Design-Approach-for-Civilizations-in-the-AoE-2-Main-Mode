@@ -192,33 +192,36 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 **Unique Units**
 
-**Konnik**
+**Uskok**
 
-*Castle Age unique heavy cavalry unit with resistance to anti-cavalry bonus damage.*
+*Castle Age unique foot archer.*
 
 *Training*
 
-- **Trained at:** Castle, Krepost
-- **Food:** 55
-- **Gold:** 80
-- **Training time:** 19 seconds
+- **Trained at:** Castle
+- **Wood:** 55
+- **Gold:** 55
+- **Training time:** 16 seconds
 
 *Statistics*
 
-- **Hit points:** 100, 120 (Elite)
-- **Melee attack:** 11, 14 (Elite)
-- **Rate of fire (Reload time):** 1.9
-- **Melee armor:** 2
-- **Pierce armor:** 2, 3 (Elite)
-- **Armor class:** Cavalry (+15, +22 (Elite)), Unique unit
-- **Movement speed:** 1.35
-- **Line of Sight:** 5
+- **Hit points:** 50, 70 (Elite)
+- **Pierce attack:** 5, 6 (Elite) 
+- **Attack bonuses:** +1 vs Infantry, +2 vs Spearman
+- **Range:** 4
+- **Accuracy:** 90%
+- **Rate of fire (Reload time):** 2.0
+- **Melee armor:** 1
+- **Pierce armor:** 1
+- **Armor class:** Unique unit
+- **Movement speed:** 1.1
+- **Line of Sight:** 6
 
 *Upgrades*
 
-- **Upgrades to:** Elite Konnik
-- **Upgrade cost:** 1,200 food, 700 gold
-- **Upgrade time:** 70 seconds
+- **Upgrades to:** Elite Uskok
+- **Upgrade cost:** 1,000 food, 700 wood
+- **Upgrade time:** 45 seconds
 
 **Regional Units**
 
@@ -240,7 +243,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 *Imperial Age, cost 575 food, 500 gold. Research time: 65s*
 
-**Effect:** Melee units (except Spearman-line) +1 melee armor and attack +25% faster.
+**Effect:** Melee units (except Spearman-line) and Uskok +1 melee armor and attack +25% faster.
 
 **Team Bonus**
 
