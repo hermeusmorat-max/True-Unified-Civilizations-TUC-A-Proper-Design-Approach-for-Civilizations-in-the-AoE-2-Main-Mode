@@ -428,9 +428,80 @@ Relics generate +33% food in addition to gold.
 </details>
 
 <details>
-<summary><code>Ergates        </code> | Romaic-core civilization</summary><br>
+<summary><code>Ergates        </code> | <code>Romaic-core civilization</code></summary><br>
 
-—
+**Civilization Bonuses**
+
+- Fire Ship-line attacks +25% faster and has +1 range; Bombard Towers deal splash damage.
+- Town Watch, Town Patrol, Loom, and Wheelbarrow cost -50%.
+- Scout Cavalry-line has 50% of its food cost paid in 70% of that amount of wood instead.
+- Building the first Blacksmith spawns 1 Cataphract (with reduced stats in the Feudal Age).
+
+**Unique Units**
+
+**Cataphract**
+
+*Castle Age unique heavy cavalry unit.*
+
+*Training*
+
+- **Trained at:** Castle
+- **Food:** 70
+- **Gold:** 75
+- **Training time:** 20 seconds
+
+*Statistics*
+
+- **Hit points:** 55 (Feudal), 110, 155 (Elite)
+- **Melee attack:** 4 (Feudal), 13, 15 (Elite)
+- **Rate of fire (Reload time):** 1.9
+- **Melee armor:** 2 (Feudal), 3
+- **Pierce armor:** 2 (Feudal), 3
+- **Armor class:** Cavalry, Unique unit
+- **Movement speed:** 1.35
+- **Line of Sight:** 4
+
+*Upgrades*
+
+- **Upgrades to:** Elite Cataphract
+- **Upgrade cost:** 1,100 food, 900 gold
+- **Upgrade time:** 60 seconds
+
+**Regional Units**
+
+**Varangian Guard**
+
+**Camel Rider**
+
+**Unique Technologies**
+
+**Vasilikos Misthos**
+
+*Castle Age, cost 100 food, 1,500 gold. Research time: 45s*
+
+**Effect:** Spawns 33 Varangian Guards at your Castle.
+
+**Kastro**
+
+*Imperial Age, cost 150 food, 50 wood. Research time: 45s*
+
+**Effect:** Town Centers, Towers, and Castles grant food equal to their total resource cost when destroyed.
+
+**Team Bonus**
+
+Monks heal +100% faster.
+
+**Missing Technologies**
+
+| Building | Missing |
+| :--- | :--- |
+| Barracks | Squires, Champion, Halberdier |
+| Archery Range | Arbalester, Heavy Cavalry Archer |
+| Stable | Paladin, Heavy Camel Rider |
+| Siege Workshop | Capped Ram, Siege Ram, Siege Onager |
+| Dock | Elite Cannon Galleon |
+| Castle | Hoardings |
+
 
 </details>
 
