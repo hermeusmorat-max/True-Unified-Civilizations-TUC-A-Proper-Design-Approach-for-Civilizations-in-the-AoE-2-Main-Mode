@@ -186,7 +186,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 - Hulk-line units train +54% faster.
 - Markets spawn a Scout Cavalry when built.
-- Researching Coinage and Caravan upgrades Knight to Cavalier; researching Banking upgrades Cavalry Archer/Light Cavalry to Heavy Mounted Crossbowman/Hussar.
+- Researching Coinage and Caravan upgrades Knight to Cavalier; researching Banking upgrades Cavalry Archer to Heavy Mounted Crossbowman; researching Guilds upgrades Light Cavalry to Hussar.
 - Sanctity is free.
 
 **Unique Units**
