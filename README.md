@@ -336,9 +336,58 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 </details>
 
 <details>
-<summary><code>Husbandmen     </code> | Anglo-Frisian-core civilization</summary><br>
+<summary><code>Husbandmen     </code> | <code>Anglo-Frisian-core civilization</code></summary><br>
+  
+**Civilization Bonuses**
 
-—
+- New Mill spawn Sheep
+- Arson is free
+- Towers and Castles fire +100% base arrows starting in the Castle Age.
+- Archery Ranges work +10% faster and costs -75 wood.
+- Shipwright -50% cost
+
+**Unique Units**
+
+**Longbowman**
+
+*(Trained at the Archery Range; -20 gold cost, -3 attack, +1 range, +10s training time)*
+
+**Banneret**
+
+*(Vanilla Konnik, but +20 gold cost, -0.4 reload time [both versions], and +30/+0.15 hit points/movement speed [dismounted version])*
+
+**Regional Units**
+
+**Mounted Crossbowman**
+
+**Varangian Guard**
+
+**Unique Technologies**
+
+**Lead Mauls**
+*Castle Age, cost 400 Food 250 gold. Research time: 40*
+
+**Effect:** Infantry regenerate 10% of max hit points over 2 seconds when attacking units while at least 10 foot archers are nearby.
+
+**Stronghold**
+*Imperial Age, cost 250 food, 250 gold. Research time: 30s*
+
+**Effect:** Castles and Towers attack +54% faster
+
+**Team Bonus**
+
+Repairers work +25% faster
+
+**Missing Technologies**
+
+| Building | Missing |
+| :--- | :--- |
+| Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics |
+| Stable | Hussar, Paladin |
+| Siege Workshop | Siege Onager |
+| University | Incendiaries |
+| Monastery | Redemption, Atonement, Heresy |
+| Mining Camp | Stone Shaft Mining |
 
 </details>
 
