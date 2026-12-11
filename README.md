@@ -436,7 +436,7 @@ Relics generate +33% food in addition to gold.
 **Civilization Bonuses**
 
 - Fire Ship-line attacks +25% faster and has +1 range; Bombard Towers deal splash damage.
-- Town Watch, Town Patrol, Loom, and Wheelbarrow cost -50%.
+- Town Watch, Town Patrol, Loom, Wheelbarrow and Hand Cart cost -50%.
 - Scout Cavalry-line has 50% of its food cost paid in 70% of that amount of wood instead.
 - Building the first Blacksmith spawns 1 Cataphract (with reduced stats in the Feudal Age).
 
