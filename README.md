@@ -664,7 +664,7 @@ Monks heal +100% faster.
 - Houses/Mills provide +10/+40 food when built.
 - Blacksmiths, Markets, Monasteries, Universities, and Caravanserais are built 300% faster.
 - Foot archers and infantry attack 11% faster starting in the Castle Age.
-- Castle Age technologies at the University, Market, Blacksmith, Mining Camp and Stable cost -30%.
+- Castle Age technologies at the University, Market, Blacksmith, Mining Camp and Stable cost -25%.
 
 **Unique Units**
 
@@ -733,7 +733,7 @@ Stables work +20% faster.
 | Stable | Knight, Cavalier, Paladin |
 | Siege Workshop | Heavy Scorpion, Siege Ram |
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Cannon Galleon, Elite Cannon Galleon |
-| University | Careening, Dry Dock, Shipwright, Heated Shot, Keep, Architecture |
+| University | Careening, Dry Dock, Shipwright, Heated Shot, Keep, Architecture, Siphons, Incendiaries |
 | Monastery | Heresy |
 | Mill | Crop Rotation |
 | Lumber Camp | Two-Man Saw |
