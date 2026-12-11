@@ -31,7 +31,6 @@ If so many people — and the developers themselves — love the fragmentation o
 * Lumber Camp technologies are 40% more effective.
 * Steppe Lancers/Elite Steppe Lancers have the cost, attack and hit points of Knights/Cavaliers.
 * When advancing to the Feudal Age, a Trade Cart spawns at the Town Center; it refunds 100% of its cost when killed.
-* Lumberjacks regenerate 10 hit points per minute.
 
 **Unique Units**
 
