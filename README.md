@@ -28,7 +28,7 @@ If so many people — and the developers themselves — love the fragmentation o
 **Civilization Bonuses**
 
 * Palisade Walls cost -67% and are built 100% faster.
-* Lumber Camp technologies are 40% more effective.
+* Lumber Camp technologies are 50% more effective.
 * Steppe Lancers/Elite Steppe Lancers have the cost, attack and hit points of Knights/Cavaliers.
 * When advancing to the Feudal Age, a Trade Cart spawns at the Town Center; it refunds 100% of its cost when killed.
 
