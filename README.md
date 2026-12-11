@@ -364,7 +364,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 - Squires, Crossbowman, Arbalester, Cranequins, Masonry, and Mill upgrades -50% cost and research +100% faster.
 - Cavalier upgrade is available in the Castle Age and costs -50%.
 - Farmers slowly generate gold in addition to food.
-- Castles have 25% of their stone cost paid in half that amount of gold instead.
+- Masonry is 100% more effective; Fortifications built +50% faster
 - Gunpowder units +25% attack.
 
 **Unique Units**
