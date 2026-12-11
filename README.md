@@ -451,17 +451,17 @@ Relics generate +33% food in addition to gold.
 - **Trained at:** Castle
 - **Food:** 70
 - **Gold:** 75
-- **Training time:** 20 seconds
+- **Training time:** 24 seconds
 
 *Statistics*
 
-- **Hit points:** 55 (Feudal), 110, 155 (Elite)
+- **Hit points:** 60 (Feudal), 110, 155 (Elite)
 - **Melee attack:** 4 (Feudal), 13, 15 (Elite)
 - **Rate of fire (Reload time):** 1.9
 - **Melee armor:** 2 (Feudal), 3
 - **Pierce armor:** 2 (Feudal), 3
 - **Armor class:** Cavalry, Unique unit
-- **Movement speed:** 1.35
+- **Movement speed:** 1.2 (Feodal), 1.35
 - **Line of Sight:** 4
 
 *Upgrades*
