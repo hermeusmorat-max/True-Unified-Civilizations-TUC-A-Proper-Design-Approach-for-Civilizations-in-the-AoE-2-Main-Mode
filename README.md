@@ -411,6 +411,7 @@ Relics generate +33% food in addition to gold.
 <details>
 <summary><code>Campesinos     </code> | Ibero-Romance-core civilization</summary><br>
 
+Castles have 25% of their stone cost paid in half that amount of gold instead
 —
 
 </details>
@@ -418,6 +419,7 @@ Relics generate +33% food in addition to gold.
 <details>
 <summary><code>Contadini      </code> | Italo-Romance-core civilization</summary><br>
 
+Hoardings is 100% more effective
 —
 
 </details>
