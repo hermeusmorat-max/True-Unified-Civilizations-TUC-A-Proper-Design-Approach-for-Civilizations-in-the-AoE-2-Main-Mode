@@ -314,7 +314,7 @@ In the 16th century, even under shifting imperial borders, the communities of th
 
 *Imperial Age, cost 400 food, 400 gold. Research time: 45s*
 
-**Effect:** Knight-line/Mounted Crossbowmen-line/Leitis base movement speed +0.15/+0.1/+0.1
+**Effect:** Knight-line/Mounted Crossbowmen-line/Leitis base movement speed +0.15/+0.1/+0.1.
 
 **Team Bonus**
 
@@ -340,10 +340,10 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
   
 **Civilization Bonuses**
 
-- New Mill spawn two Sheep
+- New Mill spawn two Sheep.
 - Towers and Castles fire +100% base arrows starting in the Castle Age.
 - Archery Ranges work +10% faster and costs -55 wood.
-- Shipwright -50% cost
+- Shipwright -50% cost.
 - Infantry units have +1/+2/+3 attack bonus against Standard Buildings in the Feudal/Castle/Imperial Age.
 
 **Unique Units**
@@ -513,7 +513,7 @@ Hoardings is 100% more effective
 - **Melee armor:** 2 (Feudal), 3
 - **Pierce armor:** 2 (Feudal), 3
 - **Armor class:** Cavalry, Unique unit
-- **Movement speed:** 1.2 (Feodal), 1.35
+- **Movement speed:** 1.2 (Feudal), 1.35
 - **Line of Sight:** 4
 
 *Upgrades*
