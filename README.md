@@ -144,7 +144,7 @@ If so many people — and the developers themselves — love the fragmentation o
 
 *Imperial Age, cost 700 food, 700 gold. Research time: 50s*
 
-**Effect:** Gorodnik, Baghatur, Steppe Lancer, Cavalry Archer and Abatis Watchman gold cost reduced by 50%; Bombard Cannon/Hand Cannoneer +3/+5 pierce armor.
+**Effect:** Gorodniks, Baghaturs, Steppe Lancers, Cavalry Archers and Abatis Watchmen -50% gold cost; Bombard Cannons/Hand Cannoneers +3/+5 pierce armor.
 
 **Team Bonus**
 
@@ -152,7 +152,7 @@ Wood sources last 15% longer.
 
 **Missing Technologies**
 
-| **Building** | **Missing** |
+| Building | Missing |
 |----|----|
 | Blacksmith | Chain Mail Armor, Plate Mail Armor, Blast Furnace, Ring Archer Armor |
 | Monastery | Fervor, Heresy |
@@ -242,7 +242,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 *Imperial Age, cost 575 food, 500 gold. Research time: 65s*
 
-**Effect:** Melee units (except Spearman-line) and Uskok +1 melee armor and attack +25% faster.
+**Effect:** Melee units (except Spearman-line) and Uskoks +1 melee armor and attack +25% faster.
 
 **Team Bonus**
 
@@ -764,7 +764,7 @@ Monks heal +100% faster.
 
 *Castle Age, cost 250 food, 200 gold. Research time: 45s*
 
-**Effect:** Yariqli +4 melee armor.
+**Effect:** Yariqlis +4 melee armor.
 
 **Ariq**
 
