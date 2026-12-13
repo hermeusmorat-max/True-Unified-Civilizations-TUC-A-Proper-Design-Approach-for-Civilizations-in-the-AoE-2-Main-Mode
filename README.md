@@ -155,7 +155,7 @@ Wood sources last 15% longer.
 | Building | Missing |
 |----|----|
 | Blacksmith | Chain Mail Armor, Plate Mail Armor, Blast Furnace, Ring Archer Armor |
-| Monastery | Fervor, Heresy |
+| Monastery | Heresy |
 | Barracks | Two-Handed Swordsman, Champion |
 | Stable | Paladin, Cavalier, Knight, Hussar, Husbandry |
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
