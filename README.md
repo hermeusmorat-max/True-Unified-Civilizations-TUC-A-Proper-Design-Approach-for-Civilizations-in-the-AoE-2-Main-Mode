@@ -533,7 +533,7 @@ Hoardings is 100% more effective
 
 **Vasilikos Misthos**
 
-*Castle Age, cost 400 food, 1,500 gold. Research time: 55s*
+*Castle Age, cost 850 food, 1,500 gold. Research time: 70s*
 
 **Effect:** Spawns 33 Varangian Guards.
 
