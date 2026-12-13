@@ -144,7 +144,7 @@ If so many people — and the developers themselves — love the fragmentation o
 
 *Imperial Age, cost 700 food, 700 gold. Research time: 50s*
 
-**Effects:** Gorodnik, Baghatur, Steppe Lancer, Cavalry Archer and Abatis Watchman gold cost reduced by 50%; Bombard Cannon/Hand Cannoneer +3/+5 pierce armor.
+**Effect:** Gorodnik, Baghatur, Steppe Lancer, Cavalry Archer and Abatis Watchman gold cost reduced by 50%; Bombard Cannon/Hand Cannoneer +3/+5 pierce armor.
 
 **Team Bonus**
 
@@ -161,7 +161,7 @@ Wood sources last 15% longer.
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
 | Dock | Fast Fire Ship, Elite Cannon Galleon |
 | University | Siphons, Incendiaries, Shipwright, Keep |
-| Archery Range | Crossbowman, Arbalest, Thumb Ring |
+| Archery Range | Crossbowman, Arbalester, Thumb Ring |
 | Mining Camp | Stone Shaft Mining, Gold Shaft Mining |
 | Castle | Hoardings |
 
@@ -366,7 +366,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 
 **Lead Mauls**
 
-*Castle Age, cost 425 Food 250 gold. Research time: 40*
+*Castle Age, cost 425 food, 250 gold. Research time: 40s*
 
 **Effect:** Infantry regenerate 10% of max hit points over 2 seconds when attacking units while at least 10 foot archers are nearby.
 
@@ -374,7 +374,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 
 *Imperial Age, cost 250 food, 250 gold. Research time: 30s*
 
-**Effect:** Castles and Towers attack +54% faster
+**Effect:** Castles and Towers attack +54% faster.
 
 **Team Bonus**
 
@@ -438,7 +438,7 @@ Repairers work +25% faster
 
 **Ordonnance Companies**
 
-*Imperial Age, cost 200 food, 1000 gold. Research time: 60s*
+*Imperial Age, cost 200 food, 1,000 gold. Research time: 60s*
 
 **Effect:** Mounted units regenerate +15 hit points per minute.
 
