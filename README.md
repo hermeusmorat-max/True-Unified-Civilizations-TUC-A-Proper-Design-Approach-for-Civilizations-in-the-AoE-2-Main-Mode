@@ -487,10 +487,10 @@ Hoardings is 100% more effective
 
 **Civilization Bonuses**
 
-- Blacksmith and Siege Workshop technologies cost -33%.
+- Advancing to Castle Age cost -33%..
 - Town Centers cost -33%.
 - Fire Ship-line attacks +25% faster and has +1 range.
-- Town Watch, Town Patrol, Loom, Wheelbarrow, Hand Cart and advancing to Castle Age cost -33%.
+- Town Watch, Town Patrol, Loom, Wheelbarrow and Hand Cart cost -50%.
 - Building the first Blacksmith spawns 1 Cataphract (with reduced stats in the Feudal Age).
 
 **Unique Units**
@@ -503,7 +503,7 @@ Hoardings is 100% more effective
 
 - **Trained at:** Castle
 - **Food:** 70
-- **Gold:** 75
+- **Gold:** 80
 - **Training time:** 24 seconds
 
 *Statistics*
@@ -539,7 +539,7 @@ Hoardings is 100% more effective
 
 **Kastro**
 
-*Imperial Age, cost 150 food, 50 wood. Research time: 45s*
+*Imperial Age, cost 150 food, 100 wood. Research time: 45s*
 
 **Effect:** Town Centers, Towers, and Castles grant food equal to their total resource cost when destroyed.
 
