@@ -488,8 +488,7 @@ Hoardings is 100% more effective
 **Civilization Bonuses**
 
 - Advancing to Castle Age costs -33%.
-- Town Centers cost -50% stone (except starting Town Center).
-- Fire Ships +1 range; Siphons is free.
+- Fire Ships +1 range starting in the Castle Age and attack +25% faster; Siphons is free.
 - Town Watch, Town Patrol, Loom, Wheelbarrow and Hand Cart cost -33%.
 - Building the first Blacksmith spawns 1 Cataphract (with reduced stats in the Feudal Age).
 
