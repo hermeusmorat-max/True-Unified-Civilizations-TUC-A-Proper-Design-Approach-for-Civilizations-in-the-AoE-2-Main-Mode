@@ -551,7 +551,7 @@ Monks heal +100% faster.
 
 | Building | Missing |
 | :--- | :--- |
-| Barracks | Squires, Champion, Halberdier |
+| Barracks | Champion, Halberdier |
 | Archery Range | Arbalester, Heavy Cavalry Archer |
 | Stable | Paladin, Heavy Camel Rider |
 | Dock | Elite Cannon Galleon |
