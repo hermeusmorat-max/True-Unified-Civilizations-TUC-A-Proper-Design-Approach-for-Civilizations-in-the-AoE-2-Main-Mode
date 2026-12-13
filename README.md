@@ -388,7 +388,7 @@ Repairers work +25% faster.
 | Stable | Hussar, Paladin |
 | Siege Workshop | Siege Onager |
 | University | Incendiaries |
-| Monastery | Redemption, Atonement, Heresy |
+| Monastery | Redemption, Atonement |
 | Mining Camp | Stone Shaft Mining |
 
 </details>
