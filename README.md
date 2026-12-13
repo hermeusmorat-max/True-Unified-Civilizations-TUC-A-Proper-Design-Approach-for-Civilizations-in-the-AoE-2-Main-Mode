@@ -378,7 +378,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 
 **Team Bonus**
 
-Repairers work +25% faster
+Repairers work +25% faster.
 
 **Missing Technologies**
 
