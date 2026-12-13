@@ -536,9 +536,9 @@ Hoardings is 100% more effective
 
 **Effect:** Spawns 33 Varangian Guards.
 
-**Kastro**
+**Peri Paradromes**
 
-*Imperial Age, cost 150 food, 100 wood. Research time: 45s*
+*Imperial Age, cost 150 food, 100 wood. Research time: 40s*
 
 **Effect:** Town Centers, Towers, and Castles grant food equal to their total resource cost when destroyed.
 
