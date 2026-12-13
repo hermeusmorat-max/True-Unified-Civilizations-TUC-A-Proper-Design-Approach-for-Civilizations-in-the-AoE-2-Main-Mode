@@ -504,15 +504,15 @@ Hoardings is 100% more effective
 - **Trained at:** Castle
 - **Food:** 70
 - **Gold:** 75
-- **Training time:** 24 seconds
+- **Training time:** 30 seconds
 
 *Statistics*
 
-- **Hit points:** 60 (Feudal), 110, 130 (Elite)
-- **Melee attack:** 4 (Feudal), 12, 14 (Elite)
-- **Rate of fire (Reload time):** 1.8
+- **Hit points:** 60 (Feudal), 110, 155 (Elite)
+- **Melee attack:** 4 (Feudal), 10, 12 (Elite)
+- **Rate of fire (Reload time):** 1.7
 - **Melee armor:** 2 (Feudal), 3
-- **Pierce armor:** 2 (Feudal), 3
+- **Pierce armor:** 2 (Feudal), 3, 4 (Elite) 
 - **Armor class:** Cavalry, Unique unit
 - **Movement speed:** 1.2 (Feudal), 1.35
 - **Line of Sight:** 4
@@ -520,7 +520,7 @@ Hoardings is 100% more effective
 *Upgrades*
 
 - **Upgrades to:** Elite Cataphract
-- **Upgrade cost:** 1,100 food, 750 gold
+- **Upgrade cost:** 1,100 food, 850 gold
 - **Upgrade time:** 60 seconds
 
 **Regional Units**
