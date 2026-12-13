@@ -487,7 +487,7 @@ Hoardings is 100% more effective
 
 **Civilization Bonuses**
 
-- Advancing to Castle Age cost -33%..
+- Advancing to Castle Age cost -33%.
 - Town Centers cost -33%.
 - Fire Ships +1 range; Siphons is free.
 - Town Watch, Town Patrol, Loom, Wheelbarrow and Hand Cart cost -33%.
