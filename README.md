@@ -490,7 +490,7 @@ Hoardings is 100% more effective
 - Advancing to Castle Age cost -33%..
 - Town Centers cost -33%.
 - Fire Ship-line attacks +25% faster and has +1 range.
-- Town Watch, Town Patrol, Loom, Wheelbarrow and Hand Cart cost -50%.
+- Town Watch, Town Patrol, Loom, Wheelbarrow and Hand Cart cost -33%.
 - Building the first Blacksmith spawns 1 Cataphract (with reduced stats in the Feudal Age).
 
 **Unique Units**
