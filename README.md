@@ -507,7 +507,7 @@ Hoardings is 100% more effective
 
 *Statistics*
 
-- **Hit points:** 60 (Feudal), 110, 155 (Elite)
+- **Hit points:** 70 (Feudal), 110, 155 (Elite)
 - **Melee attack:** 4 (Feudal), 10, 12 (Elite)
 - **Rate of fire (Reload time):** 1.7
 - **Melee armor:** 2 (Feudal), 3
