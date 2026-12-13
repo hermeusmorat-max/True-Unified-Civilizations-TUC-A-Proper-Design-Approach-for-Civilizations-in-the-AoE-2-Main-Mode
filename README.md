@@ -487,9 +487,10 @@ Hoardings is 100% more effective
 
 **Civilization Bonuses**
 
-- Fire Ship-line attacks +25% faster and has +1 range; Bombard Towers deal splash damage.
-- Town Watch, Town Patrol, Loom, Wheelbarrow and Hand Cart cost -50%.
-- Scout Cavalry-line has 50% of its food cost paid in 70% of that amount of wood instead.
+- Blacksmith and Siege Workshop technologies cost -33%.
+- Town Centers cost -33%.
+- Fire Ship-line attacks +25% faster and has +1 range.
+- Town Watch, Town Patrol, Loom, Wheelbarrow, Hand Cart and advancing to Castle Age cost -33%.
 - Building the first Blacksmith spawns 1 Cataphract (with reduced stats in the Feudal Age).
 
 **Unique Units**
@@ -553,11 +554,9 @@ Monks heal +100% faster.
 | Barracks | Squires, Champion, Halberdier |
 | Archery Range | Arbalester, Heavy Cavalry Archer |
 | Stable | Paladin, Heavy Camel Rider |
-| Siege Workshop | Capped Ram, Siege Ram, Siege Onager |
 | Dock | Elite Cannon Galleon |
 | Castle | Hoardings |
-
-
+| University| Incendiaries |
 </details>
 
 <details>
