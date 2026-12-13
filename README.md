@@ -258,7 +258,7 @@ Markets and Mining Camps provide +5 population.
 | Castle | Hoardings |
 | Stable | Hussar, Cavalier, Paladin |
 | Archery Range | Heavy Cavalry Archer, Parthian Tactics |
-| Siege Workshop | Heavy Scorpion, Siege Onager |
+| Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
 
 **History**
 
