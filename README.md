@@ -159,7 +159,7 @@ Wood sources last 15% longer.
 | Barracks | Two-Handed Swordsman, Champion |
 | Stable | Paladin, Cavalier, Knight, Hussar, Husbandry |
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
-| Dock | Fast Fire Ship, Galleon, Carrack, Elite Cannon Galleon |
+| Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
 | University | Siphons, Incendiaries, Carvel Hull, Shipwright, Keep |
 | Archery Range | Crossbowman, Arbalester, Thumb Ring |
 | Mining Camp | Stone Shaft Mining, Gold Shaft Mining |
@@ -330,7 +330,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
 | Monastery | Atonement, Heresy |
 | Market | Guilds |
-| Dock | Fast Fire Ship, Galleon, Carrack, Elite Cannon Galleon |
+| Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
 | University | Dry Dock, Carvel Hull, Shipwright, Heated Shot, Keep |
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics, Thumb Ring |
 
@@ -455,7 +455,7 @@ Relics generate +33% food in addition to gold.
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics, Thumb Ring |
 | Barracks | Champion |
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Elite Cannon Galleon |
-| University | Incendiaries, Shipwright, Heated Shot |
+| University | Incendiaries, Heated Shot |
 | Mining Camp | Gold Shaft Mining |
 | Siege Workshop | Siege Onager, Heavy Scorpion |
 </details>
