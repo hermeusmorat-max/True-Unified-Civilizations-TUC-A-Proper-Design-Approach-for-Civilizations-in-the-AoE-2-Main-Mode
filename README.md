@@ -36,7 +36,7 @@ If so many people — and the developers themselves — love the fragmentation o
 
 **Gorodnik**
 
-*Castle Age unique infantry unit. Can construct and repair the Krepost, and adds extra arrows when garrisoned.*
+*Castle Age unique infantry unit. Can construct and repair Kreposts, and adds extra arrows when garrisoned.*
 
 *Training*
 
@@ -138,7 +138,7 @@ If so many people — and the developers themselves — love the fragmentation o
 
 *Castle Age, cost 400 wood, 400 gold. Research time: 40s*
 
-**Effect:** Castles, Towers, Walls, Town Centers and Kreposts have 40% of their stone cost paid in wood instead.
+**Effect:** Replaces 40% of Castles, Town Centers, Walls, Kreposts and Towers stone cost with additional wood cost.
 
 **Prikazy**
 
@@ -266,7 +266,7 @@ From the 6th and 7th centuries onward, South Slavic communities settling across 
 
 Between the 8th and 11th centuries, sustained military and cultural interaction with the Byzantine Empire shaped enduring administrative, maritime, and literary institutions across the peninsula. Adopting Byzantine statecraft, legal frameworks, and heavy cavalry traditions while defending mountain passes and fortified hilltop *grad* strongholds, emerging Balkan polities fostered major monastic and literary centers—such as Ohrid and Preslav—that spread Cyrillic and Glagolitic literacy across the Slavic world. Along the Dalmatian coast and Adriatic islands, rapid shipbuilding and seafaring skills turned coastal communes into active maritime traders and naval powers.
 
-During the 12th to 14th centuries, large-scale silver, lead, and iron mining transformed the Balkan economy. Rich mining centers such as Novo Brdo, Srebrenica, Trepča, and Kratovo supplied a substantial share of Europe's silver, enabling local rulers to mint abundant coinage and equip armored cavalry, while major monastic foundations like Hilandar and Studenica anchored cultural and economic life. Overland pack caravans (*ponos*) and merchant colonies linked these inland mining towns directly with the maritime Republic of Dubrovnik, channeling Italian armor, crossbows, and early cast artillery into the peninsula.
+During the 12th to 14th centuries, large-scale silver, lead, and iron mining transformed the Balkan economy. Rich mining centers such as Novo Brdo, Srebrenica, Trepča, and Kratovo supplied a substantial share of Europe's silver, enabling local rulers to mint abundant coinage and equip armored cavalry, while major monastic foundations like Hilandar and Studenica anchored cultural and economic life. Overland pack caravans (*ponos*) and merchant colonies linked these inland mining towns directly with the maritime Republic of Dubrovnik, channeling Italian armor, crossbows, and early cannons into the peninsula.
 
 By the late 14th and 15th centuries, codified mining law (*Zakon o Rudnicima*), expanding banking networks, and merchant credit reshaped regional warfare and society. While Dubrovnik's merchant fleet carried Balkan metals, wax, and textiles across the Mediterranean, reliance on monetary pay and credit accelerated the shift from feudal levies toward mobile, professional cavalry—giving rise to Balkan mounted crossbowmen and fast, shield-bearing *hussar* horsemen who became renowned across Central and Southeastern Europe.
 
@@ -340,7 +340,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
   
 **Civilization Bonuses**
 
-- New Mills spawn two Sheep.
+- New Mills spawn 2 Sheep.
 - Towers and Castles fire +100% base arrows starting in the Castle Age.
 - Archery Ranges work +10% faster and cost -55 wood.
 - Shipwright -50% cost.
