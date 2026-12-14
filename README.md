@@ -256,7 +256,7 @@ Markets and Mining Camps provide +5 population.
 | Monastery | Redemption, Heresy |
 | University | Shipwright, Siege Engineers |
 | Castle | Hoardings |
-| Dock | Fast Fire Ship, Elite Cannon Galleon |
+| Dock | Elite Cannon Galleon |
 | Stable | Hussar, Cavalier, Paladin |
 | Archery Range | Heavy Cavalry Archer, Parthian Tactics |
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
