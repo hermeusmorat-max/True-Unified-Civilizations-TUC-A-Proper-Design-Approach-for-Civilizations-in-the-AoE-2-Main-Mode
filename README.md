@@ -292,7 +292,7 @@ In the 16th century, even under shifting imperial borders, the communities of th
 
 **Hussite Wagon**
 
-*(Available immediately with elite stats in the Siege Workshop when advancing to the Imperial Age and researching Chemistry, but costs +30 gold)*
+*(Available immediately with elite stats in the Siege Workshop when advancing to the Imperial Age and researching Chemistry, but costs +30 wood and +30 gold)*
 
 **Houfnice**
 
