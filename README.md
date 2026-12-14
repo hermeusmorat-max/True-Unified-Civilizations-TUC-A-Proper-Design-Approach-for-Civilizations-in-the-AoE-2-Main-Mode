@@ -240,7 +240,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 **Slovenski Mac**
 
-*Imperial Age, cost 575 food, 500 gold. Research time: 65s*
+*Imperial Age, cost 750 food, 500 gold. Research time: 65s*
 
 **Effect:** Melee attack units (except Spearman-line, Bombard Cannon and Mangonel-line) and Uskoks +1 melee armor and attack +25% faster.
 
@@ -253,7 +253,7 @@ Markets and Mining Camps provide +5 population.
 | Building | Missing |
 | :--- | :--- |
 | Barracks | Halberdier |
-| Monastery | Fervor, Redemption, Heresy |
+| Monastery | Redemption, Heresy |
 | University | Shipwright, Siege Engineers |
 | Castle | Hoardings |
 | Stable | Hussar, Cavalier, Paladin |
