@@ -158,7 +158,7 @@ Wood sources last 15% longer.
 | Monastery | Heresy |
 | Barracks | Two-Handed Swordsman, Champion |
 | Stable | Paladin, Cavalier, Knight, Hussar, Husbandry |
-| Siege Workshop | Heavy Scorpion, Siege Onager |
+| Siege Workshop | Siege Onager |
 | Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
 | University | Siphons, Incendiaries, Carvel Hull, Shipwright, Keep |
 | Archery Range | Crossbowman, Arbalester, Thumb Ring |
@@ -327,8 +327,8 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 | :--- | :--- |
 | Barracks | Champion |
 | Stable | Cavalier, Paladin, Hussar |
-| Siege Workshop | Siege Onager |
 | Monastery | Atonement, Heresy |
+| Siege Workshop | Siege Onager |
 | Market | Guilds |
 | Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
 | University | Dry Dock, Carvel Hull, Shipwright, Heated Shot, Keep |
@@ -552,7 +552,7 @@ Monks heal +100% faster.
 | Barracks | Champion, Halberdier |
 | Archery Range | Arbalester, Heavy Cavalry Archer |
 | Stable | Paladin, Heavy Camel Rider |
-| Siege Workshop | Siege Onager |
+| Siege Workshop | Siege Ram |
 | Dock | Elite Cannon Galleon |
 | Castle | Hoardings |
 | Monastery | Heresy |
