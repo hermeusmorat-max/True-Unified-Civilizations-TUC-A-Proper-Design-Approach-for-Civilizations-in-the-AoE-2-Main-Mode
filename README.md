@@ -158,7 +158,7 @@ Wood sources last 15% longer.
 | Monastery | Heresy |
 | Barracks | Two-Handed Swordsman, Champion |
 | Stable | Paladin, Cavalier, Knight, Hussar, Husbandry |
-| Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
+| Siege Workshop | Heavy Scorpion, Siege Onager |
 | Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
 | University | Siphons, Incendiaries, Carvel Hull, Shipwright, Keep |
 | Archery Range | Crossbowman, Arbalester, Thumb Ring |
@@ -327,7 +327,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 | :--- | :--- |
 | Barracks | Champion |
 | Stable | Cavalier, Paladin, Hussar |
-| Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
+| Siege Workshop | Siege Onager |
 | Monastery | Atonement, Heresy |
 | Market | Guilds |
 | Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
@@ -387,7 +387,6 @@ Repairers work +25% faster.
 | :--- | :--- |
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics |
 | Stable | Hussar, Paladin |
-| Siege Workshop | Siege Onager |
 | Dock | Fast Fire Ship |
 | University | Incendiaries |
 | Monastery | Redemption, Atonement |
@@ -457,7 +456,6 @@ Relics generate +33% food in addition to gold.
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Elite Cannon Galleon |
 | University | Incendiaries, Heated Shot |
 | Mining Camp | Gold Shaft Mining |
-| Siege Workshop | Siege Onager, Heavy Scorpion |
 </details>
 
 <details>
@@ -554,6 +552,7 @@ Monks heal +100% faster.
 | Barracks | Champion, Halberdier |
 | Archery Range | Arbalester, Heavy Cavalry Archer |
 | Stable | Paladin, Heavy Camel Rider |
+| Siege Workshop | Siege Onager |
 | Dock | Elite Cannon Galleon |
 | Castle | Hoardings |
 | Monastery | Heresy |
