@@ -159,7 +159,7 @@ Wood sources last 15% longer.
 | Barracks | Two-Handed Swordsman, Champion |
 | Stable | Paladin, Cavalier, Knight, Hussar, Husbandry |
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
-| Dock | Fast Fire Ship, Elite Cannon Galleon |
+| Dock | Fast Fire Ship, Galleon, Carrack, Elite Cannon Galleon |
 | University | Siphons, Incendiaries, Shipwright, Keep |
 | Archery Range | Crossbowman, Arbalester, Thumb Ring |
 | Mining Camp | Stone Shaft Mining, Gold Shaft Mining |
@@ -256,6 +256,7 @@ Markets and Mining Camps provide +5 population.
 | Monastery | Redemption, Heresy |
 | University | Shipwright, Siege Engineers |
 | Castle | Hoardings |
+| Dock | Fast Fire Ship, Elite Cannon Galleon |
 | Stable | Hussar, Cavalier, Paladin |
 | Archery Range | Heavy Cavalry Archer, Parthian Tactics |
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
@@ -387,6 +388,7 @@ Repairers work +25% faster.
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics |
 | Stable | Hussar, Paladin |
 | Siege Workshop | Siege Onager |
+| Dock | Fast Fire Ship |
 | University | Incendiaries |
 | Monastery | Redemption, Atonement |
 | Mining Camp | Stone Shaft Mining |
@@ -452,11 +454,10 @@ Relics generate +33% food in addition to gold.
 | :--- | :--- |
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics, Thumb Ring |
 | Barracks | Champion |
-| Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
+| Dock | Fast Fire Ship, Heavy Demolition Ship, Elite Cannon Galleon |
 | University | Incendiaries, Shipwright, Heated Shot |
 | Mining Camp | Gold Shaft Mining |
 | Siege Workshop | Siege Onager, Heavy Scorpion |
-| Monastery | Theocracy |
 </details>
 
 <details>
@@ -488,8 +489,8 @@ Hoardings is 100% more effective
 **Civilization Bonuses**
 
 - Advancing to Castle Age costs -33%.
-- Fire Ships +1 range starting in the Castle Age and attack +25% faster; Siphons is free.
-- Town Watch, Town Patrol and Hand Cart cost -33%.
+- Fire Ships +1 range and attack +33% faster starting in the Castle Age; Siphons is free.
+- Town Watch, Town Patrol and Hand Cart cost -33% and research +33% faster.
 - Building the first Blacksmith spawns 1 Cataphract (with reduced stats in the Feudal Age).
 
 **Unique Units**
@@ -783,7 +784,7 @@ Stables work +20% faster.
 | Barracks | Squires |
 | Archery Range | Arbalester |
 | Stable | Knight, Cavalier, Paladin | 
-| Dock | Fast Fire Ship, Heavy Demolition Ship, Cannon Galleon, Elite Cannon Galleon |
+| Dock | Fast Fire Ship, Heavy Demolition Ship, Galleon, Carrack, Cannon Galleon, Elite Cannon Galleon |
 | University | Careening, Dry Dock, Shipwright, Heated Shot, Keep, Architecture, Arrowslits, Siphons, Incendiaries |
 | Monastery | Redemption, Heresy |
 | Mill | Crop Rotation |
