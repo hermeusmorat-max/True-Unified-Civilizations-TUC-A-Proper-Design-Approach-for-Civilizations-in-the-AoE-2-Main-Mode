@@ -551,10 +551,11 @@ Monks heal +100% faster.
 | Building | Missing |
 | :--- | :--- |
 | Barracks | Champion, Halberdier |
-| Archery Range | Arbalester |
+| Archery Range | Arbalester, Heavy Cavalry Archer |
 | Stable | Paladin, Heavy Camel Rider |
 | Dock | Elite Cannon Galleon |
 | Castle | Hoardings |
+| Monastery | Heresy |
 | University | Incendiaries |
 </details>
 
@@ -712,7 +713,7 @@ Monks heal +100% faster.
 
 - A second Town Center can be built in the Feudal Age.
 - Houses/Mills provide +10/+40 food when built.
-- Blacksmiths, Markets, Monasteries, Universities, and Caravanserais are built 300% faster.
+- Blacksmiths, Markets, Monasteries, Universities, Siege Workshops, and Caravanserais are built 300% faster.
 - Foot archers and infantry attack 11% faster starting in the Castle Age.
 - Castle Age technologies at the University, Market, Blacksmith, Mining Camp and Stable cost -25%.
 
@@ -761,7 +762,7 @@ Monks heal +100% faster.
 
 **Temirchi**
 
-*Castle Age, cost 275 food, 275 gold. Research time: 45s*
+*Castle Age, cost 300 food, 300 gold. Research time: 45s*
 
 **Effect:** Yariqlis +4 melee armor; Scout Cavalry-line, Steppe Lancers and Baghaturs +1 melee armor.
 
@@ -780,11 +781,11 @@ Stables work +20% faster.
 | Building | Missing |
 | --- | --- |
 | Barracks | Squires |
-| Stable | Knight, Cavalier, Paladin |
-| Siege Workshop | Heavy Scorpion, Siege Ram |
+| Archery Range | Arbalester |
+| Stable | Knight, Cavalier, Paladin | 
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Cannon Galleon, Elite Cannon Galleon |
-| University | Careening, Dry Dock, Shipwright, Heated Shot, Keep, Architecture, Siphons, Incendiaries |
-| Monastery | Heresy |
+| University | Careening, Dry Dock, Shipwright, Heated Shot, Keep, Architecture, Arrowslits, Siphons, Incendiaries |
+| Monastery | Redemption, Heresy |
 | Mill | Crop Rotation |
 | Lumber Camp | Two-Man Saw |
 
