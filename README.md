@@ -761,9 +761,9 @@ Monks heal +100% faster.
 
 **Temirchi**
 
-*Castle Age, cost 250 food, 200 gold. Research time: 45s*
+*Castle Age, cost 275 food, 275 gold. Research time: 45s*
 
-**Effect:** Yariqlis +4 melee armor.
+**Effect:** Yariqlis +4 melee armor; Scout Cavalry-line, Steppe Lancers and Baghaturs +1 melee armor.
 
 **Ariq**
 
