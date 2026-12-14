@@ -160,7 +160,7 @@ Wood sources last 15% longer.
 | Stable | Paladin, Cavalier, Knight, Hussar, Husbandry |
 | Siege Workshop | Heavy Scorpion, Siege Onager, Siege Ram |
 | Dock | Fast Fire Ship, Galleon, Carrack, Elite Cannon Galleon |
-| University | Siphons, Incendiaries, Shipwright, Keep |
+| University | Siphons, Incendiaries, Carvel Hull, Shipwright, Keep |
 | Archery Range | Crossbowman, Arbalester, Thumb Ring |
 | Mining Camp | Stone Shaft Mining, Gold Shaft Mining |
 | Castle | Hoardings |
