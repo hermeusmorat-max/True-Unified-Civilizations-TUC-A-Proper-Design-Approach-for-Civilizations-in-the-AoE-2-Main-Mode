@@ -555,7 +555,7 @@ Monks heal +100% faster.
 | Stable | Paladin, Heavy Camel Rider |
 | Dock | Elite Cannon Galleon |
 | Castle | Hoardings |
-| University| Incendiaries |
+| University | Incendiaries |
 </details>
 
 <details>
