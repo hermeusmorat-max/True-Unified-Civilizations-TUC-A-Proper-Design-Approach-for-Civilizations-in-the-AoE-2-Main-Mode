@@ -785,7 +785,7 @@ Stables work +20% faster.
 | Archery Range | Arbalester |
 | Stable | Knight, Cavalier, Paladin | 
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Galleon, Carrack, Cannon Galleon, Elite Cannon Galleon |
-| University | Careening, Dry Dock, Shipwright, Heated Shot, Keep, Architecture, Arrowslits, Siphons, Incendiaries |
+| University | Carvel Hull, Dry Dock, Shipwright, Heated Shot, Keep, Architecture, Arrowslits, Siphons, Incendiaries |
 | Monastery | Redemption, Heresy |
 | Mill | Crop Rotation |
 | Lumber Camp | Two-Man Saw |
