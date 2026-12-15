@@ -580,7 +580,7 @@ Monks heal +100% faster.
 
 **Hospites**
 
-*Castle Age, cost 200 wood, 400 gold. Research time: 50s*
+*Castle Age, cost 250 wood, 250 gold. Research time: 45s*
 
 **Effect:** Villagers train +25% faster.
 
