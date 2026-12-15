@@ -560,9 +560,7 @@ Monks heal +100% faster.
 </details>
 
 <details>
-<summary><code>Falusiak       </code> | Hungarian-core civilization</summary><br>
-
-Falusiak | Hungarian-core civilization
+<summary><code>Falusiak       </code> | <code>Hungarian-core civilization</code></summary><br>
 
 **Civilization Bonuses**
 
@@ -601,7 +599,7 @@ Non-team herdable animals can be converted regardless of units next to them.
 | Building | Missing |
 | :--- | :--- |
 | Stable | Husbandry, Paladin |
-| Siege Workshop | Siege Onager, Siege Ram |
+| Siege Workshop | Siege Onager |
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Galleon, Carrack, Cannon Galleon, Elite Cannon Galleon |
 | University | Carvel Hull, Dry Dock, Shipwright, Heated Shot, Architecture, Siphons, Incendiaries, Treadmill Crane, Siege Engineers |
 | Monastery | Heresy |
