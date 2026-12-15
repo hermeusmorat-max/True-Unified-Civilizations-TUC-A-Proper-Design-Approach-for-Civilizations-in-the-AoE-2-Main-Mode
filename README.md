@@ -600,7 +600,7 @@ Non-team herdable animals can be converted regardless of units next to them.
 | :--- | :--- |
 | Stable | Husbandry, Paladin |
 | Siege Workshop | Siege Onager |
-| Dock | Fast Fire Ship, Heavy Demolition Ship, Galleon, Carrack, Cannon Galleon, Elite Cannon Galleon |
+| Dock | Fast Fire Ship, Heavy Demolition Ship, Galleon, Carrack, Elite Cannon Galleon |
 | University | Carvel Hull, Dry Dock, Shipwright, Heated Shot, Architecture, Siphons, Incendiaries, Treadmill Crane, Siege Engineers |
 | Monastery | Heresy |
 | Mining Camp | Stone Shaft Mining |
