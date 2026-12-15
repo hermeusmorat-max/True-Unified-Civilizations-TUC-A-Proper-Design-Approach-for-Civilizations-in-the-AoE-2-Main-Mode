@@ -142,7 +142,7 @@ If so many people — and the developers themselves — love the fragmentation o
 
 **Prikazy**
 
-*Imperial Age, cost 700 food, 700 gold. Research time: 50s*
+*Imperial Age, cost 775 food, 775 gold. Research time: 50s*
 
 **Effect:** Gorodniks, Baghaturs, Steppe Lancers, Cavalry Archers and Abatis Watchmen -50% gold cost; Bombard Cannons/Hand Cannoneers +3/+5 pierce armor.
 
