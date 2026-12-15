@@ -242,7 +242,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 *Imperial Age, cost 850 food, 500 gold. Research time: 55s*
 
-**Effect:** Melee attack units (except Spearman-line, Fire Ships, Demolition Ships, Cannon Galleons, Bombard Cannons and Mangonel-line) and Uskoks +1 melee armor and attack +25% faster.
+**Effect:** Militia-line, Scout Cavalry-line, Knight-line, Rams, Hulk-line and Uskoks +1 melee armor and attack +25% faster.
 
 **Team Bonus**
 
