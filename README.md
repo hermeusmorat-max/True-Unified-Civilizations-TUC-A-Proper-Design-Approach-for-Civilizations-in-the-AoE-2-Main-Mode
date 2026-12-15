@@ -452,9 +452,8 @@ Relics generate +33% food in addition to gold.
 | Building | Missing |
 | :--- | :--- |
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics, Thumb Ring |
-| Barracks | Champion |
-| Dock | Fast Fire Ship, Heavy Demolition Ship, Elite Cannon Galleon |
-| University | Incendiaries, Siege Engineers |
+| Dock | Fast Fire Ship, Heavy Demolition Ship |
+| University | Incendiaries, Siege Engineers, Shipwright |
 | Mining Camp | Gold Shaft Mining |
 </details>
 
