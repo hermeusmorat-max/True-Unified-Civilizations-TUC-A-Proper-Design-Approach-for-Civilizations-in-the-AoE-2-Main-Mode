@@ -355,7 +355,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 
 **Banneret**
 
-*(Vanilla Konnik, but +20 gold cost, -0.4 reload time [both versions], and +30/+0.15 hit points/movement speed [dismounted version])*
+*(Vanilla Konnik, but cost 55/95 food/gold, -0.4 reload time [both versions], and +30/+0.15/+1 hit points/movement speed/pierce armor [dismounted version])*
 
 **Regional Units**
 
