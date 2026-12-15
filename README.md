@@ -562,7 +562,51 @@ Monks heal +100% faster.
 <details>
 <summary><code>Falusiak       </code> | Hungarian-core civilization</summary><br>
 
-—
+Falusiak | Hungarian-core civilization
+
+**Civilization Bonuses**
+
+- Villagers kill predators in one strike.
+- Scout Cavalry-line costs -15%.
+- Mounted units move +5%/+10%/+15% faster in the Feudal/Castle/Imperial Age.
+- Stables cost -75 wood.
+- Gold Mining and Gold Shaft Mining grant gold equal to their total resource cost when researched.
+
+**Unique Units**
+
+**Magyar Huszar**
+
+*(**Melee armor:** 1 [2 Elite])*
+
+**Unique Technologies**
+
+**Hospites**
+
+*Castle Age, cost 200 wood, 400 gold. Research time: 50s*
+
+**Effect:** Villagers train +25% faster.
+
+**Corvinian Army**
+
+*Imperial Age, cost 800 food, 500 gold. Research time: 60s*
+
+**Effect:** Magyar Huszars and Knight-line deal trample damage; Gunpowder units train +100% faster.
+
+**Team Bonus**
+
+Non-team herdable animals can be converted regardless of units next to them.
+
+**Missing Technologies**
+
+| Building | Missing |
+| :--- | :--- |
+| Stable | Husbandry, Paladin |
+| Siege Workshop | Siege Onager, Siege Ram |
+| Dock | Fast Fire Ship, Heavy Demolition Ship, Galleon, Carrack, Cannon Galleon, Elite Cannon Galleon |
+| University | Carvel Hull, Dry Dock, Shipwright, Heated Shot, Architecture, Siphons, Incendiaries, Treadmill Crane, Siege Engineers |
+| Monastery | Heresy |
+| Mining Camp | Stone Shaft Mining |
+| Market | Guilds |
 
 </details>
 
