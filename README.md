@@ -157,7 +157,7 @@ Wood sources last 15% longer.
 | Blacksmith | Chain Mail Armor, Plate Mail Armor, Blast Furnace, Ring Archer Armor |
 | Monastery | Heresy |
 | Barracks | Two-Handed Swordsman, Champion, Halberdier |
-| Stable | Paladin, Cavalier, Knight, Hussar, Husbandry |
+| Stable | Paladin, Cavalier, Knight, Husbandry |
 | Siege Workshop | Siege Onager |
 | Dock | Fast Fire Ship, Galleon, Elite Cannon Galleon |
 | University | Siphons, Incendiaries, Carvel Hull, Shipwright, Keep |
