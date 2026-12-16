@@ -585,9 +585,9 @@ Monks heal +100% faster.
 **Civilization Bonuses**
 
 - Villagers kill predators in one strike.
-- Scout Cavalry-line +2 attack vs. Ranged Soldiers
+- Scout Cavalry-line costs -15%
 - Husbandry is free
-- Stables cost -100 wood.
+- Stables cost -75 wood.
 - Gold Mining and Gold Shaft Mining grant gold equal to their total resource cost when researched.
 
 **Unique Units**
