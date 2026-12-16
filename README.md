@@ -618,6 +618,8 @@ Non-team herdable animals can be converted regardless of units next to them.
 
 | Building | Missing |
 | :--- | :--- |
+| Barracks | Squires, Arson |
+| Archery Range | Arbalester |
 | Stable | Husbandry, Paladin |
 | Siege Workshop | Siege Onager |
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Galleon, Carrack, Elite Cannon Galleon |
