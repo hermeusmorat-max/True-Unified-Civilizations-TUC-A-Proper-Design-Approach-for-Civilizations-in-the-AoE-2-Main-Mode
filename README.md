@@ -279,7 +279,7 @@ In the 16th century, even under shifting imperial borders, the communities of th
 <details>
 <summary><code>Rolnicy        </code> | <code>West-Slavic-core civilization</code></summary><br>
 
-**Civilization Bonuses**
+*Civilization Bonuses**
 
 - Folwark replaces Mill.
 - Stone Miners generate gold in addition to stone.
@@ -414,11 +414,10 @@ Repairers work +25% faster.
 
 **Civilization Bonuses**
 
-- Mill technologies, Squires, Crossbowman, Arbalester, Cranequins, and Masonry cost -50% and research +100% faster.
-- Cavalier upgrade is available in the Castle Age.
+- Mill technologies, Squires, Crossbowman, Arbalester, Cranequins, Cavalier, and Masonry cost -50% and research +100% faster.
 - Farmers slowly generate gold in addition to food.
 - Masonry is 100% more effective for fortifications, and they are built +50% faster.
-- Gunpowder units +25% attack.
+- Gunpowder units +25% attack, Bombard Cannons +1 range.
 
 **Unique Units**
 
