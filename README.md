@@ -572,7 +572,7 @@ Monks heal +100% faster.
 **Unique Units**
 
 **Magyar Huszar**
-*(+5/+5 Food/Gold cost, +1 melee armor. Elite upgrade +200/+200 food/gold cost)*
+*(+10 Gold cost, +1 melee armor. Elite upgrade +400/+200 food/gold cost)*
 
 **Unique Technologies**
 
