@@ -585,9 +585,8 @@ Monks heal +100% faster.
 **Civilization Bonuses**
 
 - Villagers kill predators in one strike.
-- Scout Cavalry-line costs -15%.
 - Mounted units move +5%/+10%/+15% faster in the Feudal/Castle/Imperial Age.
-- Stables cost -75 wood.
+- Stables cost -100 wood.
 - Gold Mining and Gold Shaft Mining grant gold equal to their total resource cost when researched.
 
 **Unique Units**
