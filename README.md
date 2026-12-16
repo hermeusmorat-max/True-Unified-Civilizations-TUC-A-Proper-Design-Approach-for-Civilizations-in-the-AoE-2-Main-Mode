@@ -620,7 +620,6 @@ Non-team herdable animals can be converted regardless of units next to them.
 
 | Building | Missing |
 | :--- | :--- |
-| Barracks | Squires, Arson |
 | Archery Range | Arbalester |
 | Stable | Paladin |
 | Siege Workshop | Siege Onager |
