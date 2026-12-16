@@ -426,15 +426,16 @@ Repairers work +25% faster.
 *Training*
 
 * **Trained at:** Castle
-* **Food:** 55
-* **Gold:** 25
+* **Food:** 70
+* **Gold:** 30
 * **Training time:** 25, 12 (Elite) seconds
 
 *Statistics*
 
 * **Hit points:** 65, 85 (Elite)
-* **Melee attack:** 9, 10 (Elite)
-* **Attack bonuses:** +5, +15 (Elite) vs Cavalry; +5, +15 (Elite) vs Elephants; +4, 12 (Elite) vs Ships; +4, 12 (Elite) vs Camel; +4 vs Shock Infantry; +5, +6 (Elite) vs Standard Buildings
+* **Melee attack:** 8
+* **Attack bonuses:** +17 vs Cavalry; +15 vs Elephants; +14 vs Ships; +14 vs Camel; +6 vs Shock Infantry; +6 vs Standard Buildings
+* **Range:** 0, 1 (Elite)
 * **Rate of fire (Reload time):** 2.0
 * **Melee armor:** 1, 2 (Elite)
 * **Pierce armor:** 1, 2 (Elite)
