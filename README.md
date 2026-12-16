@@ -36,7 +36,7 @@ If so many people — and the developers themselves — love the fragmentation o
 
 **Gorodnik**
 
-*Castle Age unique infantry unit. Can construct and repair Kreposts, and adds extra arrows when garrisoned.*
+*Unique infantry unit. Can construct and repair Kreposts, and adds extra arrows when garrisoned.*
 
 *Training*
 
@@ -193,7 +193,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 **Uskok**
 
-*Castle Age unique foot archer.*
+*Unique foot archers*
 
 *Training*
 
@@ -212,7 +212,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 - **Rate of fire (Reload time):** 2.0
 - **Melee armor:** 1
 - **Pierce armor:** 1
-- **Armor class:** Unique unit
+- **Armor class:** Unique unit *(only)*
 - **Movement speed:** 1.1
 - **Line of Sight:** 6
 
@@ -421,9 +421,32 @@ Repairers work +25% faster.
 
 **Unique Units**
 
-**Coustillier**
+**Suisse**
 
-*(-20 hit points)*
+*Training*
+
+* **Trained at:** Castle
+* **Food:** 60
+* **Gold:** 30
+* **Training time:** 25, 12 (Elite) seconds
+
+*Statistics*
+
+* **Hit points:** 65, 85 (Elite)
+* **Melee attack:** 9, 10 (Elite)
+* **Attack bonuses:** +5, +15 (Elite) vs Cavalry; +5, +15 (Elite) vs Elephants; +4, 12 (Elite) vs Ships; +4, 12 (Elite) vs Camel; +4 vs Shock Infantry; +5, +6 (Elite) vs Standard Buildings
+* **Rate of fire (Reload time):** 2.0
+* **Melee armor:** 1, 2 (Elite)
+* **Pierce armor:** 0, 2 (Elite)
+* **Armor class:** Infantry, Unique unit
+* **Movement speed:** 1.0
+* **Line of Sight:** 7
+
+*Upgrades*
+
+* **Upgrades to:** Elite Suisse
+* **Upgrade cost:** 750 food, 750 gold
+* **Upgrade time:** 50 seconds
 
 **Regional Units**
 
@@ -493,8 +516,6 @@ Hoardings is 100% more effective
 **Unique Units**
 
 **Cataphract**
-
-*Castle Age unique heavy cavalry unit.*
 
 *Training*
 
@@ -762,7 +783,7 @@ Non-team herdable animals can be converted regardless of units next to them.
 
 **Yariqli**
 
-*Castle Age unique armored cavalry archer.*
+*Unique armored cavalry archer.*
 
 *Training*
 
