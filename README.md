@@ -572,6 +572,7 @@ Monks heal +100% faster.
 **Unique Units**
 
 **Magyar Huszar**
+*(+5/+5 Food/Gold cost, +1 melee armor)*
 
 **Unique Technologies**
 
