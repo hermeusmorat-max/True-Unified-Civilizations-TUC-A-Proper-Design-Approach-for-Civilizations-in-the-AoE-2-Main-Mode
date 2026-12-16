@@ -585,7 +585,8 @@ Monks heal +100% faster.
 **Civilization Bonuses**
 
 - Villagers kill predators in one strike.
-- Mounted units move +5%/+10%/+15% faster in the Feudal/Castle/Imperial Age.
+- Scout Cavalry-line +2 attack vs. Ranged Soldiers
+- Husbandry is free
 - Stables cost -100 wood.
 - Gold Mining and Gold Shaft Mining grant gold equal to their total resource cost when researched.
 
@@ -619,7 +620,7 @@ Non-team herdable animals can be converted regardless of units next to them.
 | :--- | :--- |
 | Barracks | Squires, Arson |
 | Archery Range | Arbalester |
-| Stable | Husbandry, Paladin |
+| Stable | Paladin |
 | Siege Workshop | Siege Onager |
 | Dock | Fast Fire Ship, Heavy Demolition Ship, Galleon, Carrack, Elite Cannon Galleon |
 | University | Carvel Hull, Dry Dock, Shipwright, Heated Shot, Architecture, Siphons, Incendiaries, Treadmill Crane, Siege Engineers |
