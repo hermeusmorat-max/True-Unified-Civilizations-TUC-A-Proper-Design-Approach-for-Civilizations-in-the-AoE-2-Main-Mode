@@ -414,10 +414,11 @@ Repairers work +25% faster.
 
 **Civilization Bonuses**
 
-- Mill technologies, Squires, Arbalester, Cranequins, Cavalier, and Masonry cost -50% and research +100% faster.
+- Mill technologies, Squires, Arbalester, Cranequins, and Masonry cost -50% and research +100% faster.
+- Cavalier upgrade is available in the Castle Age.
 - Farmers slowly generate gold in addition to food.
-- Masonry is 100% more effective for fortifications, and they are built +50% faster.
-- Gunpowder units +25% attack, Bombard Cannons +1 range.
+- Masonry is 100% more effective for fortifications
+- Gunpowder units +25% attack; Bombard Cannons +1 range.
 
 **Unique Units**
 
