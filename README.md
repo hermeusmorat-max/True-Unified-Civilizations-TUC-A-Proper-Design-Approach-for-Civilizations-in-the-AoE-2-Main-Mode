@@ -573,8 +573,6 @@ Monks heal +100% faster.
 
 **Magyar Huszar**
 
-*(**Melee armor:** 0 [1 Elite])*
-
 **Unique Technologies**
 
 **Hospites**
