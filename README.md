@@ -206,7 +206,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 - **Hit points:** 50, 70 (Elite)
 - **Pierce attack:** 5, 6 (Elite) 
-- **Attack bonuses:** +1 vs Infantry, +2 vs Spearman, +4 vs Siege Units (+7 Elite)
+- **Attack bonuses:** +1 vs Infantry; +2 vs Spearmen; +4, +7 (Elite) vs Siege Units
 - **Range:** 4
 - **Accuracy:** 90%
 - **Rate of fire (Reload time):** 2.0
