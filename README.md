@@ -345,7 +345,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 - New Mills spawn 2 Sheep.
 - Towers and Castles fire +100% base arrows starting in the Castle Age.
 - Archery Ranges work +10% faster and cost -55 wood.
-- Shipwright is 100% more effective
+- Shipwright is 100% more effective.
 - Infantry units have +1/+2/+3 attack bonus against Standard Buildings in the Feudal/Castle/Imperial Age.
 
 **Unique Units**
@@ -486,6 +486,7 @@ Relics generate +33% food in addition to gold.
 <summary><code>Campesinos     </code> | Ibero-Romance-core civilization</summary><br>
 
 Castles have 25% of their stone cost paid in half that amount of gold instead
+
 —
 
 </details>
@@ -494,6 +495,7 @@ Castles have 25% of their stone cost paid in half that amount of gold instead
 <summary><code>Contadini      </code> | Italo-Romance-core civilization</summary><br>
 
 Hoardings is 100% more effective
+
 —
 
 </details>
@@ -588,7 +590,7 @@ Monks heal +100% faster.
 
 - Villagers kill predators in one strike.
 - Scout Cavalry-line costs -15%
-- Husbandry is free
+- Husbandry is free.
 - Stables cost -75 wood.
 - Gold Mining and Gold Shaft Mining grant gold equal to their total resource cost when researched.
 
