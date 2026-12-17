@@ -345,7 +345,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 - New Mills spawn 2 Sheep.
 - Towers and Castles fire +100% base arrows starting in the Castle Age.
 - Archery Ranges work +10% faster and cost -55 wood.
-- Shipwright -50% cost.
+- Shipwright is 100% more effective
 - Infantry units have +1/+2/+3 attack bonus against Standard Buildings in the Feudal/Castle/Imperial Age.
 
 **Unique Units**
