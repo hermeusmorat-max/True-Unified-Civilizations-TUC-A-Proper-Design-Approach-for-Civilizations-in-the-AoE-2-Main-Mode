@@ -414,11 +414,11 @@ Repairers work +25% faster.
 
 **Civilization Bonuses**
 
-- Mill technologies, Squires, Arbalester, Cranequins, and Masonry cost -50% and research +100% faster.
+- Mill technologies, Squires, Arbalester, Siege  Engineers, Cranequins, and Masonry cost -50% and research +100% faster.
 - Cavalier upgrade is available in the Castle Age.
 - Farmers slowly generate gold in addition to food.
-- Masonry is 100% more effective for fortifications
-- Gunpowder units +25% attack; Bombard Cannons +1 range.
+- Masonry is 100% more effective for fortifications.
+- Hand Cannoneers +25% attack.
 
 **Unique Units**
 
@@ -477,8 +477,8 @@ Relics generate +33% food in addition to gold.
 | Building | Missing |
 | :--- | :--- |
 | Archery Range | Cavalry Archer, Heavy Cavalry Archer, Parthian Tactics, Thumb Ring |
-| Dock | Fast Fire Ship, Heavy Demolition Ship |
-| University | Incendiaries, Siege Engineers, Shipwright |
+| Dock | Fast Fire Ship, Heavy Demolition Ship, Elite Cannon Galleon |
+| University | Incendiaries, Shipwright |
 | Mining Camp | Gold Shaft Mining |
 </details>
 
