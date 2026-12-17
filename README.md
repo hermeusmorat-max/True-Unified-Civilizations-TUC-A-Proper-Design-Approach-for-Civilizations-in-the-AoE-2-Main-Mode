@@ -414,11 +414,11 @@ Repairers work +25% faster.
 
 **Civilization Bonuses**
 
-- Mill technologies, Squires, Arbalester, Siege  Engineers, Cranequins, and Masonry cost -50% and research +100% faster.
+- Mill technologies, Arbalester, Siege Engineers, Cranequins, and Masonry cost -50% and research +100% faster.
 - Cavalier upgrade is available in the Castle Age.
 - Farmers slowly generate gold in addition to food.
 - Masonry is 100% more effective for fortifications.
-- Hand Cannoneers +25% attack.
+- Squires also affects Hand Cannoneers and it is 100% more effective.
 
 **Unique Units**
 
@@ -441,7 +441,7 @@ Repairers work +25% faster.
 * **Melee armor:** 1, 2 (Elite)
 * **Pierce armor:** 1, 2 (Elite)
 * **Armor class:** Infantry, Unique unit
-* **Movement speed:** 1.0
+* **Movement speed:** 0.96
 * **Line of Sight:** 7
 
 *Upgrades*
