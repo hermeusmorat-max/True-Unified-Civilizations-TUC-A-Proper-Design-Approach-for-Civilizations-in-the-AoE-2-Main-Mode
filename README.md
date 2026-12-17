@@ -376,7 +376,7 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 
 *Imperial Age, cost 250 food, 250 gold. Research time: 30s*
 
-**Effect:** Castles and Towers attack +54% faster.
+**Effect:** Castles and Towers attack +54% (+100% for Bombard Towers) faster.
 
 **Team Bonus**
 
