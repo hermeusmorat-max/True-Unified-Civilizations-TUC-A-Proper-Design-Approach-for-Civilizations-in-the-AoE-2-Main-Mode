@@ -194,7 +194,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 **Uskok**
 
-*Unique foot archers*
+*Unique foot archer.*
 
 *Training*
 
@@ -253,7 +253,7 @@ Markets and Mining Camps provide +5 population.
 
 | Building | Missing |
 | :--- | :--- |
-| Barracks | Two-handed Swordsman, Champion, Halberdier |
+| Barracks | Two-Handed Swordsman, Champion, Halberdier |
 | Monastery | Redemption, Heresy |
 | University | Shipwright, Siege Engineers |
 | Castle | Hoardings |
@@ -279,7 +279,7 @@ In the 16th century, even under shifting imperial borders, the communities of th
 <details>
 <summary><code>Rolnicy        </code> | <code>West-Slavic-core civilization</code></summary><br>
 
-*Civilization Bonuses**
+**Civilization Bonuses**
 
 - Folwark replaces Mill.
 - Stone Miners generate gold in addition to stone.
@@ -589,7 +589,7 @@ Monks heal +100% faster.
 **Civilization Bonuses**
 
 - Villagers kill predators in one strike.
-- Scout Cavalry-line costs -15%
+- Scout Cavalry-line costs -15%.
 - Husbandry is free.
 - Stables cost -75 wood.
 - Gold Mining and Gold Shaft Mining grant gold equal to their total resource cost when researched.
@@ -598,7 +598,7 @@ Monks heal +100% faster.
 
 **Magyar Huszar**
 
-*(+10 Gold cost, +1 melee armor. Elite upgrade +400/+200 food/gold cost)*
+*(+10 gold cost, +1 melee armor. Elite upgrade +400/+200 food/gold cost)*
 
 **Unique Technologies**
 
