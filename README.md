@@ -31,7 +31,7 @@ If so many people — and the developers themselves — love the fragmentation o
 * Lumber Camp technologies are 50% more effective.
 * Steppe Lancers/Elite Steppe Lancers have the cost, attack and hit points of Knights/Cavaliers.
 * When advancing to the Feudal Age, a Trade Cart spawns at the Town Center; it returns 100% of its cost when killed.
-* Siege Engineers is 100% more effective for Bombard Cannons
+* Bombard Cannons and Bombard Towers blast radius increased.
 
 **Unique Units**
 
