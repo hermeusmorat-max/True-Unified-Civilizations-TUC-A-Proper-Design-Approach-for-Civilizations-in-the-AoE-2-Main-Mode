@@ -414,7 +414,7 @@ Repairers work +25% faster.
 
 **Civilization Bonuses**
 
-- Mill technologies, Arbalester, Siege Engineers, Cranequins, and Masonry cost -50% and research +100% faster.
+- Mill technologies, Arbalester upgrade, Siege Engineers, Cranequins, and Masonry cost -50% and research +100% faster.
 - Cavalier upgrade is available in the Castle Age.
 - Farmers slowly generate gold in addition to food.
 - Masonry is 100% more effective for fortifications.
@@ -598,7 +598,7 @@ Monks heal +100% faster.
 
 **Magyar Huszar**
 
-*(+10 gold cost, +1 melee armor. Elite upgrade +400/+200 food/gold cost)*
+*(+10 gold cost, +1 melee armor. Elite upgrade +400/+200 food/gold cost.)*
 
 **Unique Technologies**
 
