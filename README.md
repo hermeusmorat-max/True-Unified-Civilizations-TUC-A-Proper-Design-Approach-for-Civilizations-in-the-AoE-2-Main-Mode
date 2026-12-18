@@ -439,7 +439,7 @@ Repairers work +25% faster.
 * **Range:** 0, 1 (Elite)
 * **Rate of fire (Reload time):** 2.0
 * **Melee armor:** 1, 2 (Elite)
-* **Pierce armor:** 1, 2 (Elite)
+* **Pierce armor:** 1
 * **Armor class:** Infantry, Unique unit
 * **Movement speed:** 0.96
 * **Line of Sight:** 7
