@@ -398,7 +398,60 @@ Repairers work +25% faster.
 <details>
 <summary><code>Bauern         </code> | Continental-West-Germanic-core civilization</summary><br>
 
-—
+- Farms cost -40%
+- Town Centers +10 garrison capacity; Towers +5 garrison capacity
+- Infantry and Mounted Units +1/+2 melee armor in Castle/Imperial Age
+- Monks +100% healing range
+- Murder Holes, Herbal Medicine free
+
+Unique Units
+
+**Imperial Knight**
+
+*(Vanilla Knight, but trained in Castle for 10 seconds and upgraded immediately to Paladin (70 seconds) bypassing Cavalier upgrade. Standard Knight-line replaced by Miles-line)*
+
+**Miles**
+
+*(Vanilla Coustillier-line, but -30 hit points, +100% training/upgrade time and trained in Stable)*
+
+**Doppelsoldner (Infantry)**
+
+*Training*
+
+**Trained at:** Barracks (Imperial Age)
+**Food:** 85
+**Gold:** 60
+**Training time:** 30 seconds
+
+*Statistics*
+
+**Hit points:** 110
+**Melee attack:** 17
+**Attack bonuses:** +4 vs Standard Buildings; +4 vs Shock infantry
+**Rate of fire (Reload time):** 2.0
+**Melee armor:** 8
+**Pierce armor:** 2
+**Armor class:** Infantry, Unique Unit
+**Movement speed:** 0.96
+**Line of Sight:** 7
+
+**Unique Technologies**
+
+**Ironclad**
+
+*(Vanilla)*
+
+**Crenellations**
+
+*(Vanilla)*
+
+**Team Bonus**
+
+Units more resistant to conversion
+
+**Missing Technologies**
+
+*(Vanilla, but Cranequins, Light Cavalry and Hussar available)*
 
 </details>
 
