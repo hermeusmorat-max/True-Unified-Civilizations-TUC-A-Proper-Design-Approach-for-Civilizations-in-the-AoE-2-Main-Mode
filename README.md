@@ -396,7 +396,9 @@ Repairers work +25% faster.
 </details>
 
 <details>
-<summary><code>Bauern         </code> | Continental-West-Germanic-core civilization</summary><br>
+<summary><code>Bauern         </code> | <code>Continental-West-Germanic-core civilization</code></summary><br>
+
+**Civilization Bonuses**
 
 - Farms cost -40%
 - Town Centers +10 garrison capacity; Towers +5 garrison capacity
