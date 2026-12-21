@@ -35,7 +35,7 @@ If so many people — and the developers themselves — love the fragmentation o
 
 **Unique Units**
 
-**Gorodnik**
+***Gorodnik***
 
 *Unique infantry unit. Can construct and repair Kreposts, and adds extra arrows when garrisoned.*
 
@@ -64,7 +64,7 @@ If so many people — and the developers themselves — love the fragmentation o
 * **Upgrade cost:** 400 food, 400 gold
 * **Upgrade time:** 45 seconds
 
-**Abatis Watchman**
+***Abatis Watchman***
 
 *Castle Age unique upgrade of the Archer. Can construct and repair Palisade Walls.*
 
@@ -99,9 +99,9 @@ If so many people — and the developers themselves — love the fragmentation o
 
 **Regional Units**
 
-**Steppe Lancer**
+***Steppe Lancer***
 
-**Baghatur**
+***Baghatur***
 
 *Castle Age regional heavy cavalry unit.*
 
@@ -131,17 +131,17 @@ If so many people — and the developers themselves — love the fragmentation o
 * **Upgrade cost:** 1,100 food, 550 gold
 * **Upgrade time:** 240 seconds
 
-**Krepost**
+***Krepost***
 
 **Unique Technologies**
 
-**Detinets**
+***Detinets***
 
 *Castle Age, cost 400 wood, 400 gold. Research time: 40s*
 
 **Effect:** Replaces 40% of Castles, Town Centers, Walls, Kreposts and Towers stone cost with additional wood cost.
 
-**Prikazy**
+***Prikazy***
 
 *Imperial Age, cost 775 food, 775 gold. Research time: 50s*
 
@@ -192,7 +192,7 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 **Unique Units**
 
-**Uskok**
+***Uskok***
 
 *Unique foot archer.*
 
@@ -225,21 +225,21 @@ By the 16th century, the unified Russian state stood as a major Eurasian power. 
 
 **Regional Units**
 
-**Krepost**
+***Krepost***
 
-**Mounted Crossbowman**
+***Mounted Crossbowman***
 
 *(Only after researching Banking. Cranequins available.)*
 
 **Unique Technologies**
 
-**Zakon o Rudnicima**
+***Zakon o Rudnicima***
 
 *Castle Age, cost 225 food, 225 wood. Research time: 50s*
 
 **Effect:** Miners work +25% faster.
 
-**Slovenski Mac**
+***Slovenski Mac***
 
 *Imperial Age, cost 850 food, 500 gold. Research time: 55s*
 
@@ -288,31 +288,31 @@ In the 16th century, even under shifting imperial borders, the communities of th
 
 **Unique Units**
 
-**Leitis**
+***Leitis***
 
 *(Base melee/pierce armor +1/+1, but costs +25 gold)*
 
-**Hussite Wagon**
+***Hussite Wagon***
 
 *(Available immediately with elite stats in the Siege Workshop when advancing to the Imperial Age and researching Chemistry, but costs +30 wood and +30 gold)*
 
-**Houfnice**
+***Houfnice***
 
-**Winged Hussar**
+***Winged Hussar***
 
 **Regional Units**
 
-**Mounted Crossbowman**
+***Mounted Crossbowman***
 
 **Unique Technologies**
 
-**Sluzba Ziemska**
+***Sluzba Ziemska***
 
 *Castle Age, cost 450 food, 400 gold. Research time: 40s*
 
 **Effect:** Knight-line costs -60% gold; Mounted Crossbowmen cost -60% wood.
 
-**Choragwie**
+***Choragwie***
 
 *Imperial Age, cost 400 food, 400 gold. Research time: 45s*
 
@@ -350,29 +350,29 @@ Hussite Wagon available at the Siege Workshop in the Imperial Age (requires Chem
 
 **Unique Units**
 
-**Longbowman**
+***Longbowman***
 
 *(Trained at the Archery Range; -20 gold cost, -3 attack, +1 range, +10s training time)*
 
-**Banneret**
+***Banneret***
 
 *(Vanilla Konnik, but cost 70/90 food/gold, -0.4 reload time to all versions, +1 pierce armor to both elite versions, and +30/+0.15 hit points/movement speed to both dismounted versions)*
 
 **Regional Units**
 
-**Mounted Crossbowman**
+***Mounted Crossbowman***
 
-**Varangian Guard**
+***Varangian Guard***
 
 **Unique Technologies**
 
-**Lead Mauls**
+***Lead Mauls***
 
 *Castle Age, cost 425 food, 250 gold. Research time: 40s*
 
 **Effect:** Infantry regenerate 10% of max hit points over 2 seconds when attacking units while at least 10 foot archers are nearby.
 
-**Stronghold**
+***Stronghold***
 
 *Imperial Age, cost 250 food, 250 gold. Research time: 30s*
 
@@ -408,15 +408,15 @@ Repairers work +25% faster.
 
 Unique Units
 
-**Imperial Knight**
+***Imperial Knight***
 
 *(Vanilla Knight, but trained in Castle for 10 seconds and upgraded immediately to Paladin (70 seconds) bypassing Cavalier upgrade. Standard Knight-line replaced by Miles-line)*
 
-**Miles**
+***Miles***
 
 *(Vanilla Coustillier-line, but -35 hit points, +100% training/upgrade time and trained in Stable)*
 
-**Doppelsoldner (Infantry)**
+***Doppelsoldner***
 
 *Training*
 
@@ -439,15 +439,15 @@ Unique Units
 
 **Regional Units**
 
-**Mounted Crossbowman**
+***Mounted Crossbowman***
 
 **Unique Technologies**
 
-**Ironclad**
+***Ironclad***
 
 *(Vanilla)*
 
-**Crenellations**
+***Crenellations***
 
 *(Vanilla)*
 
@@ -481,7 +481,7 @@ Units more resistant to conversion
 
 **Unique Units**
 
-**Suisse**
+***Suisse***
 
 *Training*
 
@@ -511,17 +511,17 @@ Units more resistant to conversion
 
 **Regional Units**
 
-**Mounted Crossbowman**
+***Mounted Crossbowman***
 
 **Unique Technologies**
 
-**Chivalry**
+***Chivalry***
 
 *Castle Age, cost 500 wood, 700 gold. Research time: 55s*
 
 **Effect:** Stables work +40% faster; Knight-line regenerates +10 hit points per minute.
 
-**Ordonnance Companies**
+***Ordonnance Companies***
 
 *Imperial Age, cost 200 food, 1,000 gold. Research time: 60s*
 
@@ -578,7 +578,7 @@ Hoardings is 100% more effective
 
 **Unique Units**
 
-**Cataphract**
+***Cataphract***
 
 *Training*
 
@@ -606,19 +606,19 @@ Hoardings is 100% more effective
 
 **Regional Units**
 
-**Varangian Guard**
+***Varangian Guard***
 
-**Camel Rider**
+***Camel Rider***
 
 **Unique Technologies**
 
-**Vasilikos Misthos**
+***Vasilikos Misthos***
 
 *Castle Age, cost 500 food, 1,500 gold. Research time: 70s*
 
 **Effect:** Spawns 33 Varangian Guards.
 
-**Peri Paradromes**
+***Peri Paradromes***
 
 *Imperial Age, cost 150 food, 100 wood. Research time: 40s*
 
@@ -655,19 +655,19 @@ Monks heal +100% faster.
 
 **Unique Units**
 
-**Magyar Huszar**
+***Magyar Huszar***
 
 *(+10 gold cost, +1 melee armor. Elite upgrade +400/+200 food/gold cost.)*
 
 **Unique Technologies**
 
-**Hospites**
+***Hospites***
 
 *Castle Age, cost 250 wood, 250 gold. Research time: 45s*
 
 **Effect:** Villagers train +25% faster.
 
-**Corvinian Army**
+***Corvinian Army***
 
 *Imperial Age, cost 800 food, 500 gold. Research time: 60s*
 
@@ -845,7 +845,7 @@ Non-team herdable animals can be converted regardless of units next to them.
 
 **Unique Units**
 
-**Yariqli**
+***Yariqli***
 
 *Unique armored cavalry archer.*
 
@@ -878,21 +878,21 @@ Non-team herdable animals can be converted regardless of units next to them.
 
 **Regional Units**
 
-**Steppe Lancer**
+***Steppe Lancer***
 
-**Baghatur**
+***Baghatur***
 
-**Caravanserai**
+***Caravanserai***
 
 **Unique Technologies**
 
-**Temirchi**
+***Temirchi***
 
 *Castle Age, cost 300 food, 300 gold. Research time: 45s*
 
 **Effect:** Yariqlis +4 melee armor; Scout Cavalry-line, Steppe Lancers and Baghaturs +1 melee armor.
 
-**Ariq**
+***Ariq***
 
 *Imperial Age, cost 400 wood, 400 food. Research time: 45s*
 
