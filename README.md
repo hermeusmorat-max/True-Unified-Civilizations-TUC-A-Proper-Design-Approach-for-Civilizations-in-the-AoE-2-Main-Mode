@@ -414,28 +414,28 @@ Unique Units
 
 **Miles**
 
-*(Vanilla Coustillier-line, but -30 hit points, +100% training/upgrade time and trained in Stable)*
+*(Vanilla Coustillier-line, but -35 hit points, +100% training/upgrade time and trained in Stable)*
 
 **Doppelsoldner (Infantry)**
 
 *Training*
 
-**Trained at:** Barracks (Imperial Age)
-**Food:** 85
-**Gold:** 60
-**Training time:** 30 seconds
+* **Trained at:** Barracks (Imperial Age)
+* **Food:** 85
+* **Gold:** 60
+* **Training time:** 30 seconds
 
 *Statistics*
 
-**Hit points:** 110
-**Melee attack:** 17
-**Attack bonuses:** +4 vs Standard Buildings; +4 vs Shock infantry
-**Rate of fire (Reload time):** 2.0
-**Melee armor:** 8
-**Pierce armor:** 2
-**Armor class:** Infantry, Unique Unit
-**Movement speed:** 0.96
-**Line of Sight:** 7
+* **Hit points:** 110
+* **Melee attack:** 17
+* **Attack bonuses:** +4 vs Standard Buildings; +4 vs Shock infantry
+* **Rate of fire (Reload time):** 2.0
+* **Melee armor:** 8
+* **Pierce armor:** 2
+* **Armor class:** Infantry, Unique Unit
+* **Movement speed:** 0.96
+* **Line of Sight:** 7
 
 **Unique Technologies**
 
