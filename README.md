@@ -406,7 +406,7 @@ Repairers work +25% faster.
 - Monks +100% healing range
 - Murder Holes, Herbal Medicine free
 
-Unique Units
+**Unique Units**
 
 ***Imperial Knight***
 
