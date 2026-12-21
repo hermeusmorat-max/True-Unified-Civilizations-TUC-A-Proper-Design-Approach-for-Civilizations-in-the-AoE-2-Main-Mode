@@ -410,11 +410,11 @@ Unique Units
 
 ***Imperial Knight***
 
-*(Vanilla Knight, but trained in Castle for 10 seconds and upgraded immediately to Paladin (70 seconds) bypassing Cavalier upgrade. Standard Knight-line replaced by Miles-line)*
+*(Vanilla Knight, but trained at the Castle for 10 seconds and after advancing to the Imperial Age can be upgraded immediately to Paladin ("Imperial Paladin", upgrade time: 70 seconds) bypassing Cavalier upgrade. Standard Knight-line replaced by Miles-line)*
 
 ***Miles***
 
-*(Vanilla Coustillier-line, but -35 hit points, +100% training/upgrade time and trained in Stable)*
+*(Vanilla Coustillier-line, but -35 hit points, +100% training/upgrade time and trained at the Stable)*
 
 ***Doppelsoldner***
 
