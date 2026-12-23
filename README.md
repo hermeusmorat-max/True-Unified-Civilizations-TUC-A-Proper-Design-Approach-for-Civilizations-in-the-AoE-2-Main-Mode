@@ -415,7 +415,7 @@ Repairers work +25% faster.
 
 ***Miles***
 
-*(Vanilla Coustillier-line, but -35 hit points, +100% training/upgrade time and trained at the Stable)*
+*(Vanilla Coustillier-line, but -35 hit points, -1 pierce armor, +50% training/upgrade time and trained at the Stable)*
 
 ***Doppelsoldner***
 
