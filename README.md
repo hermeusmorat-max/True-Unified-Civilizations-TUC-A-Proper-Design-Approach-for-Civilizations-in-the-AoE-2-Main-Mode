@@ -460,7 +460,7 @@ Units more resistant to conversion
 
 **Missing Technologies**
 
-*(Vanilla, but Cranequins, Light Cavalry and Hussar available)*
+*(Vanilla Teutons, but Cranequins, Light Cavalry and Hussar available)*
 
 </details>
 
