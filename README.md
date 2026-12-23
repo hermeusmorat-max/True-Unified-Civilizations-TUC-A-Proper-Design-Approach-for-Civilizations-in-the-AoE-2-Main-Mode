@@ -304,6 +304,8 @@ In the 16th century, even under shifting imperial borders, the communities of th
 
 ***Mounted Crossbowman***
 
+***Folwark***
+
 **Unique Technologies**
 
 ***Sluzba Ziemska***
@@ -409,7 +411,7 @@ Repairers work +25% faster.
 
 ***Imperial Knight***
 
-*(Vanilla Knight, but trained at the Castle for 12 seconds and after advancing to the Imperial Age can be upgraded immediately to Paladin ("Elite Imperial Knight", upgrade time: 70 seconds) bypassing Cavalier upgrade. Standard Knight-line replaced by Miles-line)*
+*(Vanilla Knight, but trained at the Castle for 10 seconds and after advancing to the Imperial Age can be upgraded immediately to Paladin ("Elite Imperial Knight", upgrade time: 70 seconds) bypassing Cavalier upgrade. Standard Knight-line replaced by Miles-line)*
 
 ***Miles***
 
@@ -439,6 +441,8 @@ Repairers work +25% faster.
 **Regional Units**
 
 ***Mounted Crossbowman***
+
+***Folwark***
 
 **Unique Technologies**
 
