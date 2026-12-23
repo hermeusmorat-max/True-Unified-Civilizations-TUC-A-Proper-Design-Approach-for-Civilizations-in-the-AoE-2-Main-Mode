@@ -400,11 +400,10 @@ Repairers work +25% faster.
 
 **Civilization Bonuses**
 
-- Farms cost -40%
-- Town Centers +10 garrison capacity; Towers +5 garrison capacity
-- Infantry and Mounted Units +1/+2 melee armor in Castle/Imperial Age
-- Monks +100% healing range
-- Murder Holes, Herbal Medicine free
+- Farms cost -40%.
+- Town Centers +10 garrison capacity; Towers +5 garrison capacity.
+- Infantry and Mounted Units +1/+2 melee armor in Castle/Imperial Age.
+- Monks +100% healing range.
 
 **Unique Units**
 
