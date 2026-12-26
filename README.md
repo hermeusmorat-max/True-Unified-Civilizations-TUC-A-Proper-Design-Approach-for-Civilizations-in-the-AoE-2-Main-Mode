@@ -284,7 +284,7 @@ In the 16th century, even under shifting imperial borders, the communities of th
 - Folwark replaces Mill.
 - Stone Miners generate gold in addition to stone.
 - Castle Age Mining Camp technologies are 100% more effective.
-- Gunpowder units move +10% faster.
+- Gunpowder units regenerate +15 hit points per minute.
 
 **Unique Units**
 
@@ -294,7 +294,7 @@ In the 16th century, even under shifting imperial borders, the communities of th
 
 ***Hussite Wagon***
 
-*(Available immediately with elite stats in the Siege Workshop when advancing to the Imperial Age and researching Chemistry, but costs +30 wood and +30 gold)*
+*(Available immediately with elite stats in the Siege Workshop when advancing to the Imperial Age and researching Chemistry, but costs +40 wood and +30 gold, +10% movement speed)*
 
 ***Houfnice***
 
@@ -480,7 +480,7 @@ Units more resistant to conversion
 - Cavalier upgrade is available in the Castle Age.
 - Farmers slowly generate gold in addition to food.
 - Masonry is 100% more effective for fortifications.
-- Squires also affects Gunpowder units.
+- Squires also affects Gunpowder units and it is 100% more effective.
 
 **Unique Units**
 
